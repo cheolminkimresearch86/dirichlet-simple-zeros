@@ -10,10 +10,14 @@ From the repository root, check integrity with:
 
 ```sh
 sha256sum -c SHA256SUMS
-sha256sum -c FROZEN_SOURCE_SHA256SUMS
+sha256sum -c REGISTRY_SOURCE_SHA256SUMS
 ```
 
-The frozen source manifest is unchanged. For mechanical reproduction use the pinned public dependencies and a host supporting Lean Comparator's sandbox; see the [Palomar submission instructions](https://palomar-registry.org/how-to-submit). The EP1 lower bound is separately registered as [PALOMAR-2026-11-30-000042 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000042&version=1). The [EP1 upper-bound repository](https://github.com/cheolminkimresearch86/ep1-upper-bound) is a separate result, not an external validation of this theorem.
+The historical `FROZEN_SOURCE_SHA256SUMS` remains unchanged; its original Lake configuration is superseded by the registry build configuration. `REGISTRY_SOURCE_SHA256SUMS` binds the current versions of those same source paths, with only `lakefile.toml` changed. All Lean files and theorem contracts are byte-identical to R2. For mechanical reproduction use the pinned public dependencies and a host supporting Lean Comparator's sandbox; see the [Palomar submission instructions](https://palomar-registry.org/how-to-submit). The EP1 lower bound is separately registered as [PALOMAR-2026-11-30-000042 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000042&version=1). The [EP1 upper-bound repository](https://github.com/cheolminkimresearch86/ep1-upper-bound) is a separate result, not an external validation of this theorem.
+
+## Lake build configuration repair
+
+The separate A submission (run 46558998243) stopped in the Solution build before the external kernels ran. This B candidate had the same incomplete Lake library layout; no external B failure is inferred. The build-configuration repair registers all 412 supporting modules in a declarative Lake library and retains independent Challenge and Solution targets. The existing Mathlib lock and every Lean source are unchanged. Static module and checksum checks passed. Work 18 ran the pinned standard `lake build Solution` from zero project objects on 2026-12-01 KST: exit 0, 413/413 expected project modules, 1302.122 seconds. All 443 candidate input files retained their SHA-256 hashes. The independent Challenge was not built by this target. No new three-kernel run or external registry acceptance is claimed.
 
 ## Numerical provenance and licensing
 

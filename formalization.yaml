@@ -57,7 +57,7 @@ status:
     Drive-returned frozen source) verified 413 implementation modules plus the independent Challenge,
     10 Comparator contracts, Lean, NanoDa and con-ron; each con-ron run accepted 78,623 declarations including
     dependencies. The original proof scope and permitted axioms are unchanged. Historical Work 13 verification
-    is separate. External registry acceptance of B and independent human review remain pending.'
+    is separate. External registry acceptance of B and independent human review remain pending. Work 18 standard Lake Solution build passed locally on 2026-12-01 KST (413/413 project modules, exit 0); external verification remains separate.'
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -78,7 +78,7 @@ automation:
       for all sessions, token counts and total expenditure were not recorded. The author must confirm
       their personal review and responsibilities before submission. Work 16 performed module-system porting
       and two local clean three-kernel replays; Work 17 prepares source-preserving release materials.
-      No new proof run in Work 17.
+      No new proof run in Work 17. Work 18 verified the repaired standard Lake build locally (exit 0, 413/413 project modules, 1302.122 seconds); all candidate input hashes were preserved. No new three-kernel run; external registry verdict remains pending.
   spend_usd: not tracked
 fidelity:
   divergences: The integer tag 0 ≤ k < ord_z(F) implements multiplicity in the denominator; the numerator
