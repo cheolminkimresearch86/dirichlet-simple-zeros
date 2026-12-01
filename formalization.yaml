@@ -1,0 +1,142 @@
+# 2026-12-01 KST: Author-owned documentation and metadata additionally licensed under Apache-2.0; see RIGHTS.md. Third-party rights unchanged.
+# Release candidate; see RIGHTS.md for numerical provenance, rights uncertainty and owner release decision.
+version: v0.4
+project:
+  name: A componentwise-GRH lower bound for simple critical-line zeros of a fixed finite Dirichlet sum
+  description: Fix integers q > 1 and J > 0 and pairwise distinct primitive nonprincipal Dirichlet characters
+    χⱼ modulo q of common parity. Fix bⱼ ∈ ℝ ∖ {0} and θⱼ ∈ ℝ with exp(iθⱼ)² equal to the conjugate root
+    number of χⱼ. For F(s) = ∑ⱼ bⱼ exp(iθⱼ)L(s,χⱼ), assume every component zero with 0 < Re(s) < 1 lies
+    on Re(s) = 1/2. In every fixed strip l < 1/2 < r containing all sufficiently high zeros of F, the
+    lower limit, over real H → +∞, of S_F(H)/N_F(H;l,r) is strictly greater than 6792/10000. The numerator
+    counts distinct simple critical-line zeros with 0 < Im(s) ≤ H. The denominator counts zeros of the
+    same sum and height in the open strip with their analytic orders. A valid strip exists; both counting
+    sets are finite for each H; its denominator is eventually positive.
+  authors:
+  - Cheolmin Kim
+  license: Apache-2.0
+  responsible_maintainers:
+  - Cheolmin Kim
+classification:
+  arxiv:
+  - math.NT
+  - math.CA
+  msc2020:
+  - 11M26
+  - 11M06
+  - 42A38
+sources:
+- title: Selected Pair Energy and Simple Critical-Line Zeros of Finite Linear Combinations of Dirichlet
+    L-Functions
+  authors:
+  - Cheolmin Kim
+  type: manuscript
+  relationship: formalizes
+  location: Main selected-energy transfer and CGL simple-zero corollary. Manuscript v0.2.5 (unpublished
+    at preparation).
+- title: Pair correlation estimates for the zeros of the zeta function via semidefinite programming
+  authors:
+  - Andrés Chirre
+  - Felipe Gonçalves
+  - David de Laat
+  id: arXiv:1810.08843v2
+  type: article
+  relationship: adapts
+  location: Published test and ancillary Z-40.txt, https://arxiv.org/src/1810.08843v2/anc/Z-40.txt.
+- title: Fourier optimization and Montgomery’s pair correlation conjecture
+  authors:
+  - Emanuel Carneiro
+  - Micah B. Milinovich
+  - Antonio Pedro Ramos
+  id: doi:10.1090/mcom/3990
+  type: article
+  relationship: background
+  location: EP1, Lemma 14 and Proposition 15.
+related_formalizations: []
+status:
+  scope: 'Work 16 R2 frozen source: two local clean builds from zero project objects (including actual
+    Drive-returned frozen source) verified 413 implementation modules plus the independent Challenge,
+    10 Comparator contracts, Lean, NanoDa and con-ron; each con-ron run accepted 78,623 declarations including
+    dependencies. The original proof scope and permitted axioms are unchanged. Historical Work 13 verification
+    is separate. External registry acceptance of B and independent human review remain pending.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT
+    - Claude
+    - Gemini
+    framework: Lean 4, Mathlib, Python; OpenAI Codex
+    tool_setup: The human author directed the project and selected its scope. GPT, Claude and Gemini assisted
+      mathematical work and critical review across the project; Codex assisted Lean formalization, numerical
+      certification, verification and manuscript preparation. Per-lemma model attribution, exact versions
+      for all sessions, token counts and total expenditure were not recorded. The author must confirm
+      their personal review and responsibilities before submission. Work 16 performed module-system porting
+      and two local clean three-kernel replays; Work 17 prepares source-preserving release materials.
+      No new proof run in Work 17.
+  spend_usd: not tracked
+fidelity:
+  divergences: The integer tag 0 ≤ k < ord_z(F) implements multiplicity in the denominator; the numerator
+    uses analytic order exactly one. The admissible family and the strip precede the height limit. The
+    selected same-component pair-energy estimate and the passage from a locally dominant component to
+    a zero of the actual sum give the transfer. Applying the CGL witness yields the strict threshold without
+    a spacing hypothesis. This is an implication under componentwise GRH. Coverage of one summand overlaps
+    individual-L results; no uniformity in the growing modulus or family size, priority, or record is
+    claimed.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Self-assessed, with recorded local machine checks and source preservation. No independent human
+    proof-step audit, priority certification or Palomar verdict is claimed. Author must personally confirm
+    responsibility and submission declarations. The owner is responsible for the release decision and any registry attestation; see RIGHTS.md.
+alignment:
+  statements:
+  - source: The componentwise-GRH implication for the strict lower limit of the actual sum’s simple-zero
+      fraction.
+    lean: DirichletStrict.strict_bound
+    module: Solution
+    status: adapted
+  - source: An admissible strip exists, both counts are finite at every real height, and the denominator
+      is eventually positive.
+    lean: DirichletStrict.valid_counts
+    module: Solution
+    status: adapted
+  - source: For every fixed positive size, an admissible family exists for some prime modulus.
+    lean: DirichletStrict.families_exist
+    module: Solution
+    status: adapted
+  - source: An admissible one-character example exists modulo five.
+    lean: DirichletStrict.singleton_mod_five
+    module: Solution
+    status: adapted
+  - source: The precise admissibility conditions in the displayed statement.
+    lean: DirichletStrict.admissible_spec
+    module: Solution
+    status: adapted
+  - source: The function being counted equals the phased finite sum of the actual Dirichlet L-functions.
+    lean: DirichletStrict.sum_spec
+    module: Solution
+    status: adapted
+  - source: Each component zero in the open critical strip has real part one half.
+    lean: DirichletStrict.component_grh_spec
+    module: Solution
+    status: adapted
+  - source: The strip straddles the critical line and contains all zeros above some height.
+    lean: DirichletStrict.strip_spec
+    module: Solution
+    status: adapted
+  - source: The numerator set has critical real part, the stated height range, F(z)=0 and analytic order
+      one.
+    lean: DirichletStrict.simple_set_spec
+    module: Solution
+    status: adapted
+  - source: The denominator consists of pairs (zero, natural tag) in the open strip with tag strictly
+      below its analytic order.
+    lean: DirichletStrict.tagged_set_spec
+    module: Solution
+    status: adapted

@@ -1,0 +1,404 @@
+Path	SHA256	Treatment
+.gitignore	891f0279aa6ae9a9cabb869e17f16f7a674a3ebe9f9380666303d6c2660559f1	Author-owned software configuration Apache-2.0; third-party input digest is identification only
+HISTORICAL-VERIFICATION.json	f219f5c776d203d5838148a215b0a698398041f9e581c12b1970d85a8ed59e37	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+LICENSE	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+NOTICE	b84cd5f5b33382c3f9bf6310ef1d74c49705bd49edfb574bada9e2968cb9bf30	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+README.md	c3140b61d3735c1008a2bcd6de5769a28d871267c10c5a5979b4f272d8a95373	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+formalization-draft.yaml	d35dedb548600eba4ca6011e7a5cfd501be837418b929ad9fe04c04dc9406095	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+notices/CC-BY-4.0.txt	9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/DEPENDENCY-LICENSES.tsv	5640b84d3bcef37e5f2e0b60261402c59eb41c38f1cc716687f97af26c752608	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/MATHLIB-LOCK.tsv	ccffbc25c8f3647e054350231d91f9a39c6df2c5cdefe93bf16b961ba672fbc5	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/PARENT-THIRD_PARTY.md	2028819f1a7f6b938ea0ee9a4ebc58e61380f8d4ced466abf8a7eabc807af859	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/PNT-FILES.tsv	6e8a536b907bb798816a6d44c469eb2acb914122d14a4543642d388e66fa26e9	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/lean-LICENSE	8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/mathlib-LICENSE	b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/pnt-CITATION.cff	8e74799dcd66954013a52fd0f2ce7532b8b9667ecab75d87c233761ce24df30e	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/pnt-LICENSE	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/zeta23-LICENSE	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/zeta23-NOTICE	ed2ce108e56fea7a6abccdd81329e489116d759096ea7d0d51098edbaf72a3f3	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+scripts/cgl/emit_fourier.py	746d78f8a26a3f950beadd1b04a334b12e2b9abe3f198f2903bf0ed2555cd04d	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/exact_cgl.py	58ba4d3f4ee98e6814095a8a335e4ffe1abbfa30129bf569f616bd068f7366c5	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/lean_cgl.py	ea2107dec3ba8446692cd03e40787c676b7e37c1b08f0a544c26fe0932983ccb	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/output-sha256.json	4f5dc7cc93a84828ed54689a31008cb8075069ef1af5ba6db13c4b1595fa4f60	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/split.py	0c253043ba418b8816f694462e3208b4d80bbba7466e2e704f82845d56ef7060	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLIntegralBound.in	7406527bdc69a0ae80821bc460cc9d631f931fbfb5188f3d12658c63598aafce	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLMomentData.in	92e4acc44b32656c7b64f8b7066a4ef02e7bd62658ae4829d4a9795266be497f	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLPencil.in	52cfa5a1fa79fe1089f3d8b12379b67451513b91efa968d03ac34c33837271f2	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/prepare_cgl.py	c91a7e16d375e2a988dc380a647abe728c8c3a4ec5778377a8bb6ccd21ad0cb0	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/replay_local.py	a8f068dde6115c78e8290a0e57510d9701e379e25a08d0ad1b48a23aa8b76a15	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/verify_frozen.py	f1b0ad6b98645c2d5f9871070090a72847a2e98df19a6331a4c46e68d48f2f36	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+source/Challenge.lean	49795f610632f2638f06b236df28b0e15b36dee29dc8dfdfad796b94cef72ef0	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/DirichletStrictDefinitions.lean	fea20fda86006dd6a843e121a554f60b23995051640e2261409f062c3834aaf4	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/AbsMax.lean	9bb65e2edb20c4a83d35946ae2abd41ca423f17569c33c30bc7bb1bbe607b892	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/BorelCaratheodory.lean	a803de1efa382c23295f1e87ad5e77cc8c36d3ec44bf1c68f019f3d3b8ae56fb	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.lean	f5918ff0fb49b8c0ed8a9d1dbe6539dc99e5ae8eff4d5a8d66e9c9450f944c03	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanBound.lean	a2e6d11cecd4310ab51815e6bb980f51624beb0d39839e5c89b526af2c385806	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanInverseFactorBound.lean	8cc0786aa999c34f58270971a8f3a871b58a32043e0bf50dc077a41d5e4655d1	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanMajorantBound.lean	cea9abfb7e82b8256631f308f2b599490d852303df04e951c780c0c91d8c149a	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanProductBound.lean	e7a1530af081558533cb2fd9bd35ab5c6c92c30e4f42e0857b7abaad8d40858d	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Divisor.lean	c58700c9835c4f2323e1746ef26acbd335655e8c68ae5ee6340ce9186f4e4c72	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorComplement.lean	761f611c55c40b6ef55d9ac638545593ceb947bf8a826817220e3d8c4c5a4648	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean	6f1354205c4b7312f937dc4ea6d613872fb82779af87abc5b1addb2caaf3ab9a	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorFiber.lean	844ffdd4e4e04144494a50cce1ddf4ebf930ce8a7696c2a0b0fcada7410d8c59	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorIndex.lean	e97aa456b5d77aa4ebbc03032252c09e7ba48b791205653fa108e54e25e03428	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorPartialProductFactor.lean	064849c028cb3d6636500b5305dc30d31b2df6ec9050d5e846caee0189de183c	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientConvergence.lean	417322eba6b461a9992559609b7780df6841bb67b3ee52b47d86637b6531ce08	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientRemovable.lean	0f13f9c7b5b8b804b759e3d581f38f88a4bf7a76c76f7f8b10f0fcdaafb0a966	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorUnits.lean	a4a934f86c5a9301336213b9c6f4de8670ae103aeaea17048c2e700282ebe74c	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly/Growth.lean	07248e3c9192712a5994728ed6e0d9f8fb483b398a093f114f8e0b787a8dd1de	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly.lean	9f0746ffb029dbbb071dbfcca3b12660b4c459ec6789f4d99e83c1b32eddb3f0	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Growth.lean	05260c35be5067121d448e90f3098034e611798c900ed424dc1dd54276196f55	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Order.lean	b6ea09c3d6899d20a4bdda914ecd95d697f98e78025341b833ca11d5f41175ff	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean	e164d69469aafdb0617c6f959b0b1d0825664c1fdb169eda320ba23cb8634f75	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization.lean	012e7212ff5809f61ead3792e1eb56839b6652079cdedb0b12a8c4d3374c14d3	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/LocallyUniformLimit.lean	183cf35e182c8d5977218ca05e25f7eb4fdb34685cdfa1631122698977492ec8	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Norm.lean	2ef3c5113ea813e4ea8186cfc977b894e18d89a7d0a284125f41f1e1acacb098	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Basic.lean	bfade9ca2307b6c487430da99fdba5777cace94c5eafd9dd9553b332c3db3211	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Growth.lean	1dc05110fe8f370c117b44b512f1ca360d271af8361554e287e50e3829831332	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/WeierstrassFactor.lean	708ee42d01623d8069706070abd6d280ca9720da2a7e879c081ef53991725fb4	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorHolomorphic.lean	659acca72481754f11695bb3ffdaad1737a85bdaa31f92466194349d8b9a44a9	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorSupport.lean	fd1f0e1bbb4ca0d93b273b2cc301277b7084180d989e47a71796dd146db0cac1	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean	fbf87552005e163d104d8cca8b6077589d661d4845e9b139dede275a040bd848	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Exp.lean	a8228ccf1321af80c613c43ffa5868e7cd487f0e5d142c2ed5bc8b355af9ec05	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Dyadic.lean	485adc8786e3bb1887d0aa2e28393813ed622dfafccb2bdd7f5c99f06c2c8252	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/ExpGrowth.lean	8c4a1e7a4e70ab37c43226832b73d42ea194325645ce97e1cbe607cf95a8fd8a	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/PosLog.lean	6859adaca57af1bada5c21a3555334b1849b2368797d9622856158b253b090a9	Apache-2.0 | PNT+ upstream
+source/PrimeNumberTheoremAnd/Mathlib/Topology/MetricSpace/Annulus.lean	c25971a789e548c49e7dbae7cfee97ef4980a2d418805860158ea1e6ce7505c3	Apache-2.0 | PNT+ upstream
+source/SHA256SUMS	bafde116c241a864bf10a8924ae78e93da452fcc21b7a58152913dce6f2900b1	Author-owned software configuration Apache-2.0; third-party input digest is identification only
+source/SelectedAnalysis/AvgSix436.lean	20f51e38ac70f408eb283831a7dc880cfe049b5aeefa62640962e839e04e5c62	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/CarrierParity.lean	af8ea6516d0093a9ed0ec58ee3c8f1d809f1a653edaa78a79e2dd04494d3377f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/FamilyNonzero.lean	e772d66eaa360ed3aaabea56ea040c9a200b8d3bd9722fade46f16dcc31df6f8	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/FiniteWindows.lean	4b1c314bf440e3bb9138e240b57308fb332456d6400b28e014ab0afaea032ed7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/GaussianDeterminate.lean	f36e065d6d216951faa95627cd5bcade72f9f606f9a5e2f8d31327d21df1699b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/MomentIdentification.lean	45fd3895fec20876dace476452bb156b53ed030a5275a89aee933de2b5d3164e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/OddBracket.lean	4e22ac5e1fe471e6d704ea4cc97822ebcd7b18026bd13de69daf726eb1415759	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/Order436.lean	e5555ddc8e7417374597df98f54959b46056a5dc4405c48c00c2937cd3a5cd16	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/OriginalStatement.lean	ed62d3b1c282267cd73f57cd30cf6e831215c6c63680bdf2a665a0a73293416d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/PhaseOrder.lean	c903e006c92d207d873a965c2a73e5c5654bc85b899193b263c748cd8d626a04	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/PrimeDiagonal.lean	7a2dbb3c869d2c9e7779dba97aab3bb75e280654afeb70ecdde91aff62e57823	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/RealTransfer.lean	1600663d8b074f6f33ec5f68ee69de42622e85ee873e0d265dd655949c638c8f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/SimpleLimit.lean	51360a8b1c7590c5f1492732aca7e98b95d3121fc9cd635d009652b047fa5975	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/SimpleOriginal.lean	2e2e23a2000b6e2d84a9c911e9e59a8ed28790b9e0a45e830c5382af0fd8ebb6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/V3Finite.lean	7bd55b97bac8c54278cf882bbe12e78f9f521237ac2a78bb47cc5208f1b74b55	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2A2A3.lean	c8fb7fe3d216a03198bfa9aba5f792f66d922df2ae10bab479ab50908de28b78	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2A6.lean	3c78270d1f4d078a44c9e85f9e8c711a6912a663c6d955d604a31975ad5c4504	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ActualA5.lean	3c31373f7e6d9a4800b2f078da1e4ad5a2ee1717426bbef76c669425f926a916	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2BlockOscillation.lean	f5055c1222019722818599e0a7efe14a6066e9ac9bba06d4b4e42c1f44293eae	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Blocks.lean	86a806983f3e3c6c5b1ec830fa8a3487566db84711e3ec180f7de812d7840fc7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Boundary.lean	544b2223ce14f07ca7502b1a260043c7a4deddbcc128b6638418f81ea6047171	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Calls.lean	801d7cd7146d3927860e89259577d8df5f2bf3ffd1263a9de8c5977dfc52b170	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CharTaylor.lean	3b9a6fab911bb0a19b624c795aa248a41d9de0de9baa4752b10e1a278c478419	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Characteristic.lean	4e722917aa7ba3d8b3dd58d7e0bf51f15f8c85f583d0745599e1c851a21763c8	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Circle.lean	3157bf518ccf073a4c023e034203d633db75ef9012c08f9c0d5c442ac6ccac43	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CircleIntegrals.lean	7796de81ba792ecf199b4dcc0e7b992b727c737fad18a2f0e04eaf9c82a17cda	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Coefficients.lean	cc72180f21d27023ae1c86b968fbc2e61bc66d2b356a60463e0571fbc5c5fa2b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Completion.lean	de190a53aa1f58332aa5d4360ca724eae1a6c07943998106d5fdf40c6a680658	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ComponentCount.lean	c4a94dc2fc9fee26eb6cc5b0036b79f709050eb0a14e043f8c670cf9f18618fc	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CosineCost.lean	65816c88eb59fb9b0b54948da7ddd573608b2b6bfa6bceadc24512953f5c1344	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CostTransfer.lean	0ee28b1aa8fafe70677a204ab5b44266b235b8801db666275cd9221256506e04	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CountMoments.lean	ff4e612545fbd4835a9840189558ff3abf567603526d996def3f24b27e2ef171	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CountSelector.lean	ce629296b0304b4c9ff2219d6a0d9e015f35aa82ed3ce0ea4d0d9e258ff7b22f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CountWinner.lean	3db6e4159ea8236240e1ee955c62b2a87d473ac02a9cfead1dfddf078543f917	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Covariance.lean	2705bac3fef62f019c73690107b3be71cb34bcf9b8d6abb9efac034af16216c0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2CovarianceTaper.lean	27e016271c062a80ebf0ad21bec927f1ad17383fa397302937c8e64898b89187	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Denominator.lean	58c25631e8652f80ea2aef99dbe15c61ced8230c2bae3825251cf4c7e9439ede	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Dyadic.lean	07c79349ab20b3332f272ab34555c4fb25f9b58c5a8199eb12f6f551d0aadff3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ExplicitBridge.lean	10675dcc85e4224f119790436b6527d690cb520506600c534a6cb784c564b9d2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ExplicitCosts.lean	2beb12099b45a2e7baccf804bdd630f96d5d5091645f3042bef631819755586a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2FixedStrip.lean	1444b85b2aacc829b54ecee8c84d44797de6d8fa6d52fe53912f47efba34dc41	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2FourierActual.lean	92e574b305bf296bb3f51bf9341d2f184542d53b81f7fca605dab1ec3101835d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Fourth.lean	ffc37426ef3b886dab9a938d3b6b126fc5cf36f2182879f9d141cee6ad3f10ca	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2GaussianChar.lean	3f705b16da04b6933f4ab7112c3fd1ecbe34666418a7d4a6475bc4861b5226de	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2GaussianMoments.lean	e4544c451ecdf8fd4495ac9afe7cf70c84e42970879ef9af345b00485f403b80	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2GaussianProjection.lean	1d9f89684f488f9b69c8e013adbeca571eccff1adcdff03ee1333cb92e7be06d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2GaussianWeak.lean	cef1e6e40dd96c2f2c5bc87d0e7f244f7f077349b8346e5f76d1508d0be75641	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2HaarJoint.lean	c6e6e9ed79a878244ad77b1bb6514413cacc557979eb85a9eeccf82ce89e5b57	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2HaarMoments.lean	e4a68bf93e4b0722a0942669fcab17c822f22a43d09085f6183161492a7bfac3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2HaarWords.lean	7ac8e1d0f9538fce54969c71a5b78999ecb594592c081c13a99c31951c4ce59d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2LayoutCost.lean	db97ff9c29a0020aae844ae09780a2ff97ed593f8989378b00c37da9d11c6a9a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Mean.lean	2390a6f7f9f08055b899718a3445a21f8ada2c5b246c0c7ff4effdd6c284ffc1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Mertens.lean	b64bdc8515f240b33665311e8efa6323e68a3e1f76a24521acaa1b08608810ea	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentAllOpposite.lean	61fcc699aa1a7aff0a9e59140e43f0d1ec052957c1804b8de701b44e734ffc85	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentBoth.lean	7392ce2cbd2d028ee69687942ee7be895311e1396573a78b912a4723e954ead1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentOpposite.lean	585556d06edc64b359fd6d8b8c08a612c8000f76111e375bdc9f0da027cca492	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsActual.lean	839d028ac7f0ab23714b41be664433fd02302aad7a399ac0a9b115c40e33c680	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsConstant.lean	06b3fe1d976ac55b557bab3acebb6c4efb448fa626c92ce16707802f53e16bc0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsMainTerm.lean	bf5b0984d72095600ad67d8ab64ca18fda9fff1a72b9ac9b321e5f558a91ba98	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsProduct.lean	49861fb58ea2fef710d6c22866e7382a65ce7b8426431e68f40bcbb89fe8cd39	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsSeparated.lean	5bae2883048bb7f9b265c862264f13c7e432c9aa13c644812f06fe0bb803efff	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsSquare.lean	d2548227672471c3028ed50f42aa2cc86786deb5d457e4baf463ac85e5b5a0e7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2MomentsWaves.lean	f1daedfcef65ac2bc665a9d35692029b1ab9c8342baaad9ab6f89833e993a4fd	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2NearTies.lean	db7496b0db824f55eee4490898a04ae36e4e4a129d11e33f5b3a07e05b1c6eb8	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Osc.lean	5136fd7c11877b8561ae484980b30fbde9d923298964eb294dbb7a352ee1cd1e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2PhaseLaw.lean	b644f195c422882ee3c17e05138b5059db9ac728fc1bbce39beba657c41688de	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Polarization.lean	44be8172799a391e1baa4210f6ffe7df53000e0186fd7f6a94179bd13a880544	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Polynomial.lean	c7bdb9c5c9bc05ea8fa014866cc9fc6cd6c539009899c34a0a1c9f65ad6beb72	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2PolynomialBridge.lean	772a45e2bf62e03b20e14e70ebb18e7d2ba0bb755cb0f5191af126a2a04f5b79	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2PowerCosts.lean	bc81b24c0aea994e8a0d7506b4240c22bf76eb113168386ab830ca4cdd910214	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2PrimeQuadrature.lean	2c4b65af1afbfa67c478fa3f1baa6c8a0e9ae6364fc959c39ca5cac52a39cfb6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2PrimeWords.lean	50c30221f828a23a74906bd37fb3ca3fcdcf3c8132de2e2066c66480255e77e1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ProductMean.lean	d20f33b52fc3b2534941e6f5c82d5685b3d2c8f92ce789a76deb38cf8be0925e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Projection.lean	8b66c2bbc842805396ce19fb8fa253310563f07fed011d4b0abec2d2c4501e31	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2RealTime.lean	34051e26de187e499db0f86eba06fb259728a344b457fda23b246d17ad60f74d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2RetainedCells.lean	15dbed48eeecc88bb870c12c2798c10d12f283d92e9aa572cf9751b8be883c09	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Scales.lean	84f5b8761d18be1da80ff952d4f92fdfea4ad111f840a4933595cfeb17492cad	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Schur.lean	7671e4b4c40aad5661a5cad4ecd5113f47aed267e171fd3997136d2383c38f8b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2SelectionBudget.lean	009b89cfb471b69d3e8a9f7e63f9e6baaf1a381ae4ac4acc6a3e4b4efbf3c0c8	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ShiftKernels.lean	abd13dccd8a7caf6ec5e79fab11d1d292fde21f6a45b57a483ee3d84c1673b5b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ShortDerivative.lean	588d677845ead7d484fca2070c8d4328e7b0562c4af32d338f7ba5ad6cd84360	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ShortGaussian.lean	d16272b0873b45d0a9c8b05ee12f1025706d05d62b34a0f9b8a327c8ff43d18a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2ShortWords.lean	67f6a86b3e8f659146dba1f021961b0cc288b582715d14fed01231eb4ec310ad	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2SquareLaw.lean	acc0288c8a2e264712579152be918f84886a3daf637f14aeca5270fe62b63f7a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2SquareWinner.lean	fc5e664b4357d5b2ebb34db1a3da8dda0e540a6870cfbcdd255a0724d9e69f7c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2TorusWeak.lean	ba471dc42d66b810e025fb313ba202b0cc13fabc1ca2241d35ec0b8b2425e16e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2UnweightedLaw.lean	9355f5ec810ffd9b2fb2ca8d932e241063c5fc966cc44f8a7f92fe58199bba70	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2UnweightedMoments.lean	afe0f7611573834f0f84b5fac1e50ebd26c487a131de46061e8a767c8470333c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2Variance.lean	56667d4b67e4902c7830aa0b9a47b43f769d4313fbf6996f08bb57710f6b6131	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2WeightTransfer.lean	0456fd426f3c84f019c85125331f1bf2efea0b3ff35cab1d39d7ebdaceb425b3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W2WindowMeasure.lean	de42db0c3e3ec8fdefc1c6c47e0fc525e097165c429da2ac335609eb4180e373	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3Actual.lean	1e7d2de84b40bf4db38d23970fcf2ce9826fffbc768844224ecb615ad25a55a3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ActualCount.lean	7677faa4457863ba2abb26884bad7ebeb29642bb0be55d709aecc78227b53943	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ActualSigned.lean	7ebfe5ea82f46786e30b0c350937a29f1e72e859e417171ee7cf7cddfd1cb4fc	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ArchWindow.lean	0dee5a992600f32b514daa8f800d0fc09e53f0ae6bdf00ed234753ee22c005a6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ClassicalBridge.lean	f4595da6ea1407448e4ead6f9118fe17a937e05af86a37fa12ec1284aa41fc29	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3End.lean	c5f49e6b1efcbc87564efae4164c0d6d5419bf94512bcbb70a36c400226f8152	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3EndFourth.lean	521f0f1d67c59457fc2dff6b77bd8ea5dc6d97440c66ea13e8e9c3ac3054d1f6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3EndFourthArithmetic.lean	ac9da89eb82ad3398925538b8a2853b7f2fa5a7a87b9d657c1d894c3b8f29d58	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3EndMajorant.lean	25a7ea04abaa70d376884c2b326a72024e177ca77cf009066f8a5844793887fb	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3EndUnit.lean	e027427a2d7b0682a35f7b98b05709062bfe361c044e87736ebe15a9a425b13b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ExtGamma.lean	c4076cc08eae53f16d53c81a1bbc84610d8cda2bfff72f8a089a11244f28d726	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ExtGammaSeries.lean	e01b718b367de7cc564eea9a0cdbc991008c4c5f42afea0c3facdaab114493f0	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W3ExtStirling.lean	4f4378e83a0b80e92e80d2df6aa180b164727b9a3d47162725cd5dbe759cbda6	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W3LogHorizontal.lean	1bd5fd0aecc9ba9fb55b094a2ae065d045a70bb09993247bcfa540febb072edf	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3LogIntegrable.lean	4e3128077a07b0b9f025e013bb408fd507b4c0f1ad42f2c071f87e289ad5a720	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3LogKernel.lean	f9a658bded4a03834536ac396bb6b9352330a9f5b665c8e13eb2dff47b135ab3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3LogKernelMean.lean	d5a20d87701d1284e6e78b10f1d10458646759c21b12245b9b93a850511d0200	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3LogRemainder.lean	1dddf10624988c0d0fbe703146c8909e165b9fded1a93f5d6b080be0533e2f96	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3LogSelberg.lean	56517b397dd554b6bd525ed0e5bd001a12fa025f72b671a89f612d27559a5ffa	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3NarrowFourth.lean	c02dc76dcfc4a58aa768b51b149b0b2fd5c6eb40ec902f5a9f380eb604fb79eb	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3SelectedLimits.lean	7eb02e6116b025fd13dd061976608f097cdbdfef96406032bb6cb322d289965d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3WeilPrime.lean	5ff7916c575297db8b1a6e9843aa1c8f4c4482dc5ae6089171202c1129201169	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3Wide.lean	a42d88a05d1981b8485512f513ba6e6740e118fe47b302bebaf69ca51c16873f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3WideYoung.lean	131384e76ee923ba7b11a6ccbcc8776b5a64ed43d2a108cbb97250df4ab2f2ba	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ZeroBridge.lean	f944babaa9abab718fd0f872043383b2a22ebca4c41aa68b2d846558771ca48d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ZeroMass.lean	9eb39c20a5f41cd4950d235cdd9616ffe1f776767c8f5309214277e74d71eef1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ZeroShell.lean	70156abd7921a78c5df7ceeee3cd620546b3314bcf49ab32ce41bb20099a1fc2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W3ZeroWindow.lean	f2475bff0041a445a7abe9a024e6ce0866cbf4c878a4fed688d89d484bf7784c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4A7.lean	b7a84b45eb43c86d585f85ef280f693ebf0eca92fc3c6781acf9108b3b5b5b74	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4ActualBudgets.lean	0452fe6815a2fc1c1426535827407aaa73d47afe15f8ff095f284205bc91fbe0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4BlockWinner.lean	02eb15c51e5f7a02682c63a0ae55f3c5b3a1c37a8af846eed90041bee9deb996	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Blocks.lean	95dd2739d93fc8b4495cad7184b566f96494169db34c327dbdb1fbba20682ec5	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Cell.lean	c34629afdf23230255cad476c47d823699935771234415167a9e16878c24a445	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Clusters.lean	a61fe62d09814de482469688440051830c5e911d4e8fcbdc03000157200ca7ba	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4ComponentInputs.lean	4404b665bd479836d0a52dbdf6e8da45864f191cbbbca67acc19b064d998f11b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4ConditionalEndpoint.lean	5e39f4ad0e17f6de5d6f524833e1cdd383f5960b47b9a7106bfa09ef419d7108	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CosIBP.lean	114d8b6a78f4cbbfa1241012c7d3eed44c7c04c088d97c8dd07bab81bafeb582	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CosProfile.lean	c9f2d15a0b64e10fb81991198d688cece7c3b883b8ab4c4784c2e85aaa73b84b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CosTransform.lean	6bc536c05d7709910723c68cb1f58074ff3a34749c444b8ccfb1e097943b17ce	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Cosine.lean	2310401de951a7a81385cd19352598292a9f5b0086b3ae445e1b9414fe4f7112	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CosineWinner.lean	01a5ba9c2ae31418fc73510f62eaca21d11405ee5d93c175d8c6f6c5edd0b32d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Cost.lean	0912a1e1bfa61686935dee83b923dc18f9868f8bae69cf59d007cb900bcafca2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CountMass.lean	9dae17fde345fbb26e9139f82e3510e594b42965de34870aa7afa82217b6e326	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4CountTest.lean	847a38bfb9313c0f5059919926c961f279e964a44fca7f5e21bb1784e842616f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Decay.lean	f92d728db983d6036f78679aad1247a8feecc752e2f18ec952e6317aba6bc64e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4DecayEstimate.lean	1fa9489404b3f73687fd87a4f7aeced295ab079386c7e2a8f6993a1bb7be35cf	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4DecayFinish.lean	0f40fa2665cdb02858db5b34d8d8888ac829c04591ee5a92858f1e2b6130a5cd	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4DecayProfile.lean	05b28263c6e2ec9ac701bb11571ff0de28eb584945d930f7e45e707f753374fb	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EndpointInputs.lean	e159a5320bffee2e4d770410dbe6147ab766a8460838bf0e698ca8a3e68bf86f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EnergyBudget.lean	7f06c03b6821bdc89bc44e12a02f8aa2ca411b1e885e06061506e88ba257292b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EnergyComparator.lean	6fdacdf7f15d881c0253eb6ec27c7cbd93126cf57d5d632f8d1a1c4a1fefe067	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EnergyError.lean	378a73d23e1ce16339cff1a9733c229df9becbf8fd500ab1cb5334889952e520	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EnergyRows.lean	5ec714d874315236249d98657f5a3c49fd5710a71903c5069c490fa32bf1de9e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Envelope.lean	c3bd1e36a9e9e1d48172f877ed3aba56df718fb03d401acbefd15908419d440d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4EnvelopeTail.lean	0c603da5a7cd75de46dcd7cd2cfebb03fbcf3cefecd3a3b2a53f7e1a584c40a2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4FourSmooth.lean	8acc46be10c688eb90862f711ef3e74fcfe3770d03c7d250ac635f277edcb24e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Fourier.lean	af2aca797698fc2b90e0826122a092e9c5ac8e806a5148c4fc32af7d74c96749	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4GapWitness.lean	9749fc185e6d94f0a82971ffeefe484a90d4ac0c6be7d8440a5860f9009ff3fe	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Gram.lean	c6b2dea18308530b7de4394a967ff8fb8f8925ab3b470f14b0524d36ddb81050	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4KeptCosine.lean	c65be7676f362ba4e510088173ee1ca8a8eb341436b1e3fa224560738dea6eb4	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4KeptCost.lean	25c97dd99d1d945d1c56f29efd87c34719c7432cf2b428af6f5def72304a2466	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4LayoutArray.lean	5d7fd9b60f54b9a4e0ec7fbd583d2c4311299309cc42e3267ab73739a9d942b6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4LimitAlgebra.lean	cdfb9cc44f1cfd3c4091b8762c14a0a0043d0dbdd4cb81b4f8b22a224213fa76	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Local.lean	f24de2e1c40eef44ee75bb97c25c2f626b86be9759f58fdb99339057ec23491a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Pair.lean	66ad3fe7e6b72f229bfe3a05dd740c480a55b92332cf52c5b093861816aa4a52	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4PairBounds.lean	dcd91967e8e4495db584722e5136f58044733a0b5d3ee33b8de439ded5f333f1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4RecordGeometry.lean	e6cd37e17e0e058155df71906b2e22bdcc21c375805ea7d37edb9ca083940624	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Region.lean	db6ea14fa2b7be261e2e9ff363026dc96898f099cc07cb2a9546c1f2e115ec9f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4RegionBound.lean	133d036f443cb31c9193c3c8ce1849f1c61719ab99cf9746bb3d0d82c735dfde	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Regroup.lean	846d857415453bc44eaa785460830f7b2147e4671372cc77c7b342de6c26bf7a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Row.lean	bf101a8746224972a7384941e762d4ee339fced893920be3e8ee03e5a50761ae	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Slice.lean	eaba9f87083ff66b439eb16a8b1af84bbf8caa110bc836b0c310023180299901	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Spectral.lean	a8971f6bcd2594af1f9130288acb0df0475a901061f82cbcae24ec271521559f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4SquareEnvelope.lean	06ef1955fb0b0d460ca8a031d9d548f09cb8e4098e82481cb4d6503abd214fc4	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4UniformEnvelope.lean	45925ed769f11c7f02400ca7c28f2e4d3c104eb73dcb58add4d1c12005ee3110	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4WindowBudgets.lean	c0f335312feb8f0381114913406a66f4ef40ef1bf0c270ab6bae2c23ebb0ac9e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4WindowFromRoots.lean	f29db006c96cbd5e9bdd0547ae889c477b68b78063ce883a89cb7df9a91d48f4	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4WinnerSmooth.lean	e0b88aaea99809ccdac5731c5d9421fe957f7c0d6112c5f6193527699b2c62c6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W4Won.lean	add0c6f4bc5a686dd30d8065019a703f2787b39a4b705f71e8414259347f508f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5AbelBounds.lean	2fbd2d41943f6cab6f99de9125977b7d72ce8f936f3476dff6a243cb3321f24f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5AbelDifference.lean	7998403018d484b7e4e7fc7d01ea127f46689e2c60078646842d7f64fc833130	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ComponentCount.lean	77f07917701e2d4a1c4a38394123b3c205947797c7c6e5fea073471c95c1dd92	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ComponentGrowth.lean	2b5ce8bd46d02db699b7e225aa58146afb33ffb13875bef22fa218320097f328	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5ComponentJensen.lean	23424f5698f5448c919f6af88a4365d74c91c8e8c58b775a0b465ff265499b97	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountActual.lean	14034c39d72fb0117f2d5c85ac16c463ddd7b87650145c6c3b8e75416216f3f2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountAngular.lean	48bb26e47e41373f7912b58488db249284afa9932d7cac296a5c9be749b26b7b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountAveraged.lean	0ad3175757b5d7045cd1a3a25d2966f2806aa3be78dd207b5f529983882370bc	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountDisk.lean	e066a5162096823c31e1fae60a471cf64e25385bd5c565a2d45cc87de020fc5f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountDivisor.lean	e62f47164450b6ceef3c871d336283adbfa8f9ebc60a15d00b03eafa8f68b23b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountGrowth.lean	0a8edf5da14b11667440c0a3305cc136d7f56eff5df6636db0392375a134c42b	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5CountRadius.lean	b4fa03425bda2779b3177ece6e136dc93cab608c0a46a1cf0f097825cec4a6e9	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5DenAnchor.lean	76a7d2fadfec4c5db1182cc9374da1391c9e11175ce6464c7b64b3e2814d5f00	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5DenHeight.lean	8853c818bc64f25681e03d6c37fa1647ca4edf9271356b88239dad768c555976	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5DenPeriodic.lean	07ada4978e446bb2f664e9a05ece4394d48fc8a8462e987d5cd0a3cedc55a1b4	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5DenVertical.lean	6a5b879c46c28bbf59a125703644b994aca386e4456b0c1ee5a3b454526e3044	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5Denominator.lean	e8860fe83f40a6fb9828eb23c617649b6cdecec8c95d40e0877e4dea9ff09eeb	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5DirichletRepresentation.lean	5466fa634213d3af4238978fbbaef42ae933364277aea456bd9b0f7bae8d1d60	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5FamilyGrowth.lean	8dfd316a6b5f5c196c9a4197911e5781ae4a27d6003212f4ccd223a29a03a12d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5Final.lean	c333dc1590c69daf0b1ce69c9a525312d91fef9f90d92022c3451e8ef1e983f6	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5FormulaAssembly.lean	f2226315c5ed96aadca6b25176f5a23e7dae6b123ae6e9f28b1b3f3acd44748b	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaChiDisk.lean	88b3cf3e8e4c089d7709bc36339c96fd8beca71448db4742b7a7be15375d5aa2	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaDisk.lean	95bd2ec3e4608e7b7ee283c3bc411a514fa6613b39c97da7c7ff475c45938c94	Apache-2.0 | PNT+ port, project modifications
+source/SelectedAnalysis/W5FormulaEnd.lean	94f235759148c3428c96d8d57ccd0ac25cfdfdcbd558d249d683a4a925e85162	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5FormulaFourier.lean	fe43c2d11d9319bf0152f62887f80fb79bb2f843add46f9318be811f445d6d6f	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaGamma.lean	8e69d7be7ccc145b746fd234dc0bc50ac4aa0f2ef81c046d74c0f7d8a6ec6d83	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaGammaFactor.lean	9417b370e1a8662bd6e965fd69608dea5810cc661793207db2ba443ff51fa5bf	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaGammaVertical.lean	18ddfe23b9752934f2e25bb5a63c1b9e246d7810917dede268e760fa1c222f03	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaGoodHeight.lean	64de7a152b18383aeb979418640e3f3f95a3cffe24b8c9c6ab8f36c2729d8ce4	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaHorizontal.lean	0a91ee7d4d9a326f544bc4a7e4204e549c96af7693d97e74d50fac745e2e0fbf	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaLBound.lean	7285d5588a43fdc3fcc81373db91f2914407e845b29442cd9f48072ba732f90e	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaLandau.lean	c06f9ca8d02f1f264d5eb23111f39ffb55ec55fa82572155cf611c570ab79a17	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaLineLimit.lean	2bfbedff7ea56f7a6ad0e278b93e23e040ed6f74203c65470176a2817ac232d2	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaPrime.lean	4e0a386258361780391f078594f148aafda7eb299e698a5245f9bd75146c1a1f	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5FormulaRectangleLimit.lean	e5fe2a93439aaa82fceef7bbfcf9778b057d587d450a3aff229c4c823a7ab9db	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5FormulaReduced.lean	7d5252292f3da9011d1c7a6e296a9fc675358df88f3f224c7e16f1285e271893	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5FormulaZero.lean	7204a5e2e5ee2595acbcfcb27fab6d699851022fb587621a479da84c0b378b9a	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5GrowthSelection.lean	d5185344f53d6874e7fbcd7a032902b984483ace081f39e57c11c8aff84846f7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5GrowthTarget.lean	7744b1a6362780c7e16d3263252aae8366cbdec497b092d70cdcb9914121fc3c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5JensenEndpoint.lean	858e6ebbf8d55747e234ef17572e893005e13a71f229733048416479985d1b91	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5OneInput.lean	d40eacf5acc638834f9373938fe99ae0689ad8878f726665ff5632fe46f6f237	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5RepresentationAnalytic.lean	5f53fb492fe64750949c26d79a335934600bfb95fe84c10e74c9e223005c3341	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ResidueActual.lean	4f367c691a43d0ed276dd206bb91edc2a19520d8bbc0f8c9e7e851fe6ddc002f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ResidueCompletion.lean	1d7cb1fbf7f58da43263ff65cefe27e00755c31301b95d97f31f6502fe55cebf	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5ResidueContour.lean	9d10c7caf701652d51d56bed755dbd9ed7b089f991700c7dcf4fbc10668c153e	Apache-2.0 | PNT+ port, project modifications
+source/SelectedAnalysis/W5ResidueGeometry.lean	13b8ebcf2f18870b7fb85920cca9b6bac269877e53390f4e099a6109b6d38566	Apache-2.0 | PNT+ port, project modifications
+source/SelectedAnalysis/W5ResidueWeighted.lean	13527e3ec7249ac548099befbeae80adb5edeea93cf389716cedc3ebd5c0e5e4	Apache-2.0 | Zeta23 port, project modifications
+source/SelectedAnalysis/W5SelbergApproximation.lean	b39dd1aed78e4822e8404ade47e78aa218fa8e2cfb07e547ea3279c965ff0cf1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArch.lean	6bc8a2d4d5e4e038ca43c72bc64facdd2602e0a44d89432995bbe183702f3f82	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArchFourier.lean	a46c57a7efa9ea3d1d6007b329988d8388a54c29fb1806d176734001c62f8e69	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArchInterchange.lean	0ef1e43b8df963bc4945da75c8e5e3cee6b8d0bbdc088c85bb874538a4baeff4	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArchLaplace.lean	e5517439c2c62812e761e47817bda0f0fcdb17b0bbe015ce06c9df48c151afa9	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArchSeries.lean	f7928c71ff0a63321dac9c13cda637e908164f676f5024a7f7c7885844f00c74	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergArchSwap.lean	b1242d604407955ef17e5eb12a3c8161b82092e482889fd2349ec36988b29853	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergCompact.lean	7935278e45336f27ff6dfad68214cef9a79ae5c0afe781c22673f73400bd83d7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergContinuation.lean	31ed3aef2b19e65b959f9a888aeed7e87c7562055704188c011887288dfb397c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergContract.lean	06b6c856d3b7c1faf181227214f7e2b3ae89a90cde363bf4b3b6bf8565dcca1e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergDominated.lean	70bbfff0a219ca1776dfee27f32a47019e4cf719ac2c7bc4d6efd41142ad20ca	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergDualFormula.lean	527516b4cdff8ecfbe0e69a17e524fae24e1cfe92a8fb9ed0c700d5c991d1f6a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergEstimate.lean	a9c3639fd5b7079f577f0ab34aecb5428cf2393e509e40e24984254690e998c9	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergEuler.lean	e97e5da763ea0506c0ad4855703568a9dd968cdea287e6cbed7f051fc8c2bb9c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergFar.lean	08678e628124ad3f8024f45a5e4c90dad713cbc016a58c3a6521bad6a13b29aa	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergHalfPlane.lean	de5c946c2060e3b5a565fcd42dca33c342ca82eee0c158af1b89ce5d6c118860	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergHorizontal.lean	0499a3fcabbdc84741380225e2909df02726603795e901558a95a1fa41e41fd0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergLimit.lean	6737ea8914bac655eee4c07390052c7bfc6eea5d76f3d1e23264c959d61cef9d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergMollified.lean	dd80f459e5b7b0df90b9cad0192d2c15a84f88c5f1976d8ae35ae247e20b792d	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergMollifier.lean	4c30997e0573045e4a2b0d2cfbd49372e3c6aa5c2b54969b4e99b445216e004e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergNear.lean	d462bdd49a19174368991f75dad44f91397708b76db9d3514a39512f9a458881	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergNormal.lean	e7a691497106166c6a0833c6b72467302ec3a0fa105daf994ae019e916fb9e5a	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergRamp.lean	c3d38b589605612a026da1d9899a049e5eb5793b142d1ad4fd1518fbbc40aeaa	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergRay.lean	f9ef56a106195db679f00ee97c1cb792de5159768981fd67a29940d5b1de54bb	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergTransfer.lean	a698c23c6ff7ac01ce43e927acb04638d24091af228568acb4935bf8517330b9	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5SelbergTrivial.lean	d8f13468c6a562e2bb2c4ccf60fbac07c215c40563853ae4a10c6836bcb1ce3e	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftArch.lean	8241a000874750832cf232605298ce0bc4f475a4ec76cc87a00433d908265b4c	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftCanonical.lean	096f0116723cc8aaa5677ae71ba96bd90af47b9d3acd5f942bf1be557cfb5b19	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftDivisor.lean	4a5296e7cb0656947e4ca70737b4f0185e8efd3974147c64ee25f383441f1275	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftDomination.lean	e26244e4d2d7f1aefe7f3bc761e76670d72ffafa8c4f759084118288f6d11a63	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftEnd.lean	6a1f17ffbb056609254457e3835b91ee1fd146c00b9849db66d3458e87c4102f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftGrowth.lean	9696fb669acaec59ed0f39962f8d4bcf6fbca0bd13f41b47fca8ca3fc63c02b2	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftKernel.lean	84fd73de4139e72fff7ff95e0982a75a5511c277044a6be2c249a334ef1851f3	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftMass.lean	5ed3d967d16021980b2f0355de8ddf0ef5a26e4b8714c9a12f339cf88632c271	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftMellin.lean	a353b23ef3468d6154d64db5454328b6c24e2024543437fe040a4d60be855491	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftOccurrence.lean	44ac818a0ea4ee8952fa72ba9bbfac379bb95bde0874e6b21c45e2f1b39c37d0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftProduct.lean	2d0bfc519f4e784ec30bdbc0cca4f330c48f38c291614581ae97a1e1e8760f54	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftRight.lean	fa06cae4b024929ef363dce4c7698ece8cb44546d72605a5bd1e56fe89c617c5	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftStrip.lean	f5413f1a1976a77ed3265157fc064a03da365e3645f1bcf13c2f18d1cb2c47b1	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5ShiftTrueLog.lean	923a2a26bf74fad501fb5a6376e1239221c7f7f48d7ad1c364a79463cf2bc441	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W5TwoInputs.lean	cd9675a0c1f4ef374c8838def481c642515af7de241405f9421ff20ddf014ecd	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W6Final.lean	35d64b5420a6417abe95ae8b1202025030466f6119fe957406e28b9a580d85c7	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/W6Nonvacuity.lean	213213663b1b47cd89355c543e96dbd3e8094934ec883dbf01d617080a280cac	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/WeightedGaussian.lean	5c11f53626c12d755fc09cb928f97276e0cd8af0bfb4b067d6e9ac93ec5c7ed0	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/Weights.lean	dec3f952403197fd505b44b687c23d64900d1cf2574888fd16e9fbdcadff871f	Apache-2.0 | Project Lean code
+source/SelectedAnalysis/WinnerMass.lean	ba89c708ca0e3c28a1e34f949c207f8b0f0f8234f8f2f63c2b0edb512bf5c925	Apache-2.0 | Project Lean code
+source/SelectedEnergy/Finite.lean	6e4446000fa7557500e4746a78d659aae9f9e74989f164b973926d09e8b13512	Apache-2.0 | Project Lean code
+source/Solution.lean	82e116a820ecc37c537265c69d971e6a58556125d3837b181ea1470c51a44027	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/W10CGLActualFourier.lean	c70f6d13e8ab78b15fa08ab60bd6fc4a5487cc0a427d7cab811e7a61d78ae37b	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLGramFourier.lean	ebec73a03dbba7970b9bb27065749314ded3ef42c0159946119ec6c33e788c6f	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLMatrixFourier.lean	5bf496c77de99f0e793d70ddf4379e64f66b05e05eef19c8ddcc73bf1e0e7b50	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLMomentIntegral.lean	f5984ea8045345d6a6c93139090fb28d568f7c05cd559cf5994028676bc316e1	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLNorm.lean	bec34adb6066da463fbfba1609e41b63d91f63f74918ea903e9882fc9fbfb607	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLParentTransfer.lean	0d1df57de16c38eedac35e63b775c18b3c79701836c38f6a683d4f318b455097	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLProfile.lean	d6694d8d70c69c3a4912bc601878308688d2d7579d59a50c13080020dac933ea	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLRawEnd.lean	3a6840f6da9e01dc51d15c4f712455008828d6309db58013f7b2d66dbf2dd9ec	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLRawTarget.lean	74c794d342fd496591cc279af2819b6ff6b51941bc5aef8a41d99322632939c8	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLRealSigns.lean	22a41ad333dda113b4ae7815bd829ad60f6094121acb2cc246ba80480bff4009	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSchwartz.lean	6d8e2e88bb7a31164d93041ef2c292b7c9868f810295ca82f17d4055741b0223	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSignProfile.lean	bf1f14dea9f9b1efed244295b615807ede96ddba6172b7b9d81975d10a5604c0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSlackIdentity.lean	0fb45d1aafa3b838e6728e42d82d51f98590483e87b26d7a3826c4ee67c3a246	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLStrictCost.lean	34355e0130694a7be928e26c2140bf250c73345de3e73965a463f9a442765ab0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLTest.lean	5131201a99a56d270aa172fd5cef83f574d1bf310f746b01eca96cd7aa789926	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLTransferAdapter.lean	c16600f1669c6cc55107966bdfbe547485ac5eaecbc9a0ad9572fe52c1d089a6	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWave.lean	4c161418be486d967a27d9006ab30e23bbf6ab98ef53f170b2073a547becf643	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWitness.lean	68d2676e61bc4369cfa02b67ef14c9f1d41c43a781a6b73c11b2533e5b5a2ab0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWitnessIntegrability.lean	6c59247a57f310bfda3649cdc4b55d368deb6c1f5c629c39ae16169a0e5d9fb4	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10EPApprox.lean	0fd2ed51430338295a8195c64afe23734eb8e832aa641184b6c0ff9e8b5a2911	Apache-2.0 | Project Lean code
+source/W10EPBandCost.lean	05f50d2a8314a74690eaef88053f307e4c526557d88232ece2d75de0fffb129b	Apache-2.0 | Project Lean code
+source/W10EPDensity.lean	9f752648794739e24f9d258831892c4ae4fd68ea675a4faafa1a28f5af463e6f	Apache-2.0 | Project Lean code
+source/W10EPFirstStage.lean	4cb491ad410cdf1f3e8dba0fa31193d138562ad76d38c247d263031f3a47e004	Apache-2.0 | Project Lean code
+source/W10EPFourCore.lean	95f4f7d698762b5c37217a610ac273db6851cd092d317de9145645a3186331c1	Apache-2.0 | Project Lean code
+source/W10EPInfimum.lean	4a4c4350390390629f17ddfac72c9df3476f74ff6d45841d430f97daf957ced3	Apache-2.0 | Project Lean code
+source/W10EPKernels.lean	105fb420370c555e5def4a59ff8d80ca211e2cb11810f9829b1f19b4760ef205	Apache-2.0 | Project Lean code
+source/W10EPSecondCost.lean	0679fef607eb1c339b2508c06a8c54c7a0bfcc187becfa3b4a040df54240ba3c	Apache-2.0 | Project Lean code
+source/W10EPWitnessFourier.lean	78c73a41dc7ef0b1ddf8dd3a71a74a05f8532e487551546871161b6c58557310	Apache-2.0 | Project Lean code
+source/W7ActualFilter.lean	f288b295bca7e8f209b31fa6797fcdeb7ad48833ec5bb940bded6cfb878d7e90	Apache-2.0 | Project Lean code
+source/W7Analytic.lean	ac9789e26139dc58d5cd81fdbca8d3a7e8d4b0b63484c2872d04590e124cc1f5	Apache-2.0 | Project Lean code
+source/W7Arrays.lean	7ee94c6cae7531aca7764833192a39c9d88da13b5628e7804964c63a7196b74c	Apache-2.0 | Project Lean code
+source/W7Boundary.lean	7ce552defdd1a65e793183d5fb81d56e7cb551e0bbee42709d172ac3d9002569	Apache-2.0 | Project Lean code
+source/W7Brackets.lean	5b2cf36e40a95208988380962ce8b7f9c8d1ec753e2a50f50a87eb3000b3412e	Apache-2.0 | Project Lean code
+source/W7Filter.lean	17bf34e3a9f7b812e210d5e32ecede87582f64437f69a845d352465fdf009a58	Apache-2.0 | Project Lean code
+source/W7FilteredGrid.lean	edd5cf6425f8251ecdd327d5ee64f00715d8ce1029668bbe5bccf25873d7f2ce	Apache-2.0 | Project Lean code
+source/W7Final.lean	1e9cde78a17a321f6be9cccf4df4a4256c4874c11ee5bf0fbaaab12ca597c7d1	Apache-2.0 | Project Lean code
+source/W7Geometry.lean	b9379bcdf5ecd824881f4fedad5956b5a5d1e330c0e4a45cf83936f2c5c35489	Apache-2.0 | Project Lean code
+source/W7GridRate.lean	45843261c01a3bc9b3678c30e3b5193b3da3ab4bb16c8bf7bd07ca60276eaac0	Apache-2.0 | Project Lean code
+source/W7Limits.lean	2376aed60a577f465c4f7bfd2d54b78ad97b22112e90bb6b44513c7d05142caa	Apache-2.0 | Project Lean code
+source/W7LocalTransfer.lean	01ebcb0a7f4f07e9fee6e9860d9c66a31161b4f979f22fddba268d787e4c9d8c	Apache-2.0 | Project Lean code
+source/W7LogBounds.lean	bb7478473fbb52e56634dd1856e4037118cb94cf38d604e157a0418a07c73fa0	Apache-2.0 | Project Lean code
+source/W7Prime.lean	51be0a6fd17e7c4558d84e33a082aca64cb8db90151205dde44058b7b6a56eca	Apache-2.0 | Project Lean code
+source/W7Rouche.lean	0c0bb95d20f8f5945140e76805918e9fefde49ccd597a67c3b8eb7d84885a64b	Apache-2.0 | Project Lean code
+source/W7Singleton.lean	5f77b96e6d1c761ab62af9d63708e3db7fb74b6e4590802f336406985584bccb	Apache-2.0 | Project Lean code
+source/W7SingletonRectangle.lean	139846b7f86358464c11cd089bd334f39c07d582eb9dc39c617d8269bb09219f	Apache-2.0 | Project Lean code
+source/W7Specification.lean	3044c6da5948f7ca1d3c43bc09f4c1afb21950ab2aef1390854d374c6c0b038d	Apache-2.0 | Project Lean code
+source/W7SurvivingBoundary.lean	0a64ed600b07fb6f079673ddfc21b4d867f2a03a656aa3628eeea9067aefd3ac	Apache-2.0 | Project Lean code
+source/W7Transfer.lean	60554b02e9c82059f515f236cb61cee4e7ab2951b0d608b7aee0cbbb7ebda0eb	Apache-2.0 | Project Lean code
+source/W8Bernstein.lean	249bad57eb7b4eb80178d3b1af642a1c786afaacd08bf03e320154893b84d9d2	Apache-2.0 | Project Lean code
+source/W8BernsteinCheck.lean	a4d9807bce515dce144ef69c44d099704740ce82e5606ef755f91be5f13e2762	Apache-2.0 | Project Lean code
+source/W8Cost.lean	897b56c78163dc2167076a30cb25737918240112a7ed933dcb548bcd58dfecee	Apache-2.0 | Project Lean code
+source/W8CostMachin.lean	2c6bd16e12a425463954550970c9b9d7275dd549afd0bf2820c57222b577cfbe	Apache-2.0 | Project Lean code
+source/W8CostPrimitive.lean	ee0495a4c3951f8dd2f11bbe2ba769e3ee1a650b83c0219262c35ea9bc907810	Apache-2.0 | Project Lean code
+source/W8Dilation.lean	11ebc3e2ca2b08df8113902635469f427d375077fa0c66950855ef98055c72c6	Apache-2.0 | Project Lean code
+source/W8Energy.lean	72dad6c5d6136f3f168648a9879517fcb12a558e104296cf526f14741af8db35	Apache-2.0 | Project Lean code
+source/W8EnergyProfile.lean	10dc5892ae3b1154ba4f31f39799e23b56879530ce3bb2987232742e20361d75	Apache-2.0 | Project Lean code
+source/W8GaussianData.lean	51ac8f63768c5469c8eab779d3b8ed4667b8c9ff66af0c133ee396f88020386b	Apache-2.0 | Project proof code with embedded certificate or arithmetic
+source/W8GaussianFourier.lean	e9ec965323e1ac2ffbe7d5e9d65ae2197addbff9a922ec6a560d906f436eb517	Apache-2.0 | Project Lean code
+source/W8GaussianHorner.lean	c5b29f3c3ce9054c8c414428705c1fcfb6f38d1ba7fe42fd3dade7d1820c1d55	Apache-2.0 | Project Lean code
+source/W8GaussianProfile.lean	7520c95c0c778c9f3862520518c4e5939089ad7a9305523a2f2670bd8d6d5fbe	Apache-2.0 | Project Lean code
+source/W8SpectralRows.lean	794d2870566c25970bd2fcd9f68f00129cbf734c7f8934acba120db240366c3a	Apache-2.0 | Project Lean code
+source/W8SpectralTransfer.lean	645fb535554c318d17bb5c44f57f467e691af19317f5dd3aefa9361d219e9d44	Apache-2.0 | Project Lean code
+source/W8SquareMajorant.lean	a06b9537d428fc36762abe30710cc75b84a6b6b2581ec1c4e97b1c927968b971	Apache-2.0 | Project Lean code
+source/W8Transfer.lean	858e1845b10963d6396b7998b2e27be5deb5467da2d2860e6c9f547b9719fca6	Apache-2.0 | Project Lean code
+source/comparator.json	16d74e8ac25ab257548b6fbcb56b0901057e8069645172be85142bfc87ca15da	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/direct-public.json	9ebc10905eda274fd4b15b7175cdbe2b2a5ac526f58d464cec4edbf1a0da42b2	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lake-manifest.json	2393cccb2af0bc850e477b565c016a313f5b328725638fb22d758e943f542adb	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lakefile.toml	cce2d71d7790875a8759329054b7e0c5e768c0680685c527a7880041529c81b3	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lean-toolchain	582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/proof-graph.json	6463cc5aaada360c3ac15e877479f9f24b1394a3745936dfb312c4aede53594f	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+RIGHTS.tsv	SELF	Author-owned explanatory metadata CC BY 4.0
+SHA256SUMS	SELF	Checksum manifest; no change to underlying rights

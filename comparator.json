@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DirichletStrict.strict_bound",
+    "DirichletStrict.valid_counts",
+    "DirichletStrict.families_exist",
+    "DirichletStrict.singleton_mod_five",
+    "DirichletStrict.admissible_spec",
+    "DirichletStrict.sum_spec",
+    "DirichletStrict.component_grh_spec",
+    "DirichletStrict.strip_spec",
+    "DirichletStrict.simple_set_spec",
+    "DirichletStrict.tagged_set_spec"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

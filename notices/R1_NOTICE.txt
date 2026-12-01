@@ -1,0 +1,10 @@
+Selected Pair Energy — Work 13 B source-reconstruction edition (2026-11-30)
+Cheolmin Kim (2026)
+
+Apache License 2.0 applies to the author's licensable software, proof sources, reconstruction programs and machine-readable software configuration. Other rights are unchanged. Author-owned explanatory text, verification summary and submission metadata are offered under CC BY 4.0. Do not infer a transfer of rights over third-party data or third-party code. The file-level inventory RIGHTS.tsv describes this edition. The included historical source is not modified by the packaging process.
+
+The included PrimeNumberTheoremAnd files and Zeta23-derived modules retain their upstream copyright, Apache-2.0 license, author and change notices. See notices/pnt-LICENSE, notices/pnt-CITATION.cff, notices/PNT-FILES.tsv, notices/zeta23-LICENSE, notices/zeta23-NOTICE and the historical notices/PARENT-THIRD_PARTY.md. The fixed sources are PrimeNumberTheoremAnd e9906138410f8f76ca66b9bc252d0993f3ee348c and Zeta23 11b6c7e3c927df2658f513b6b68ea7f8929c62c5.
+
+The required external matrix is from Andrés Chirre, Felipe Gonçalves and David de Laat, arXiv:1810.08843v2, ancillary Z-40.txt. Neither this file, the original Julia program nor its 48 generated Lean data-bearing modules are redistributed. Readers must acquire the original lawfully and generate them locally; the upstream terms govern the data. Mathematical facts and source attribution are retained. The CGL/CMR upper-bound witness is prior work. The fixed Lean and Mathlib dependencies are retrieved separately, under their own licenses.
+
+AI assistance: GPT, Claude and Gemini assisted mathematical work and critical review; OpenAI Codex assisted the historical formalization, numerical certification, and verification. ChatGPT assisted preparation of this source-reconstruction edition and its static checks. This does not assert independent human verification of every proof step, priority, or registry acceptance.

@@ -1,0 +1,1572 @@
+{
+  "Solution": [
+    "DirichletStrictDefinitions",
+    "W10CGLProfile",
+    "W10CGLRawEnd"
+  ],
+  "DirichletStrictDefinitions": [],
+  "W10CGLProfile": [
+    "W10CGLTest",
+    "W8Transfer"
+  ],
+  "W10CGLTest": [
+    "W10CGLSignProfile",
+    "W10CGLSchwartz"
+  ],
+  "W10CGLSignProfile": [
+    "W10CGLWave",
+    "W10CGLRealSigns"
+  ],
+  "W10CGLWave": [
+    "W10CGLMatrixFourier",
+    "W10CGLStrictCost",
+    "W10CGLNorm",
+    "W8GaussianProfile"
+  ],
+  "W10CGLMatrixFourier": [
+    "W10CGLGramFourier"
+  ],
+  "W10CGLGramFourier": [
+    "W10CGLActualFourier"
+  ],
+  "W10CGLActualFourier": [
+    "W10CGLFourier",
+    "W10CGLData",
+    "W10CGLGram"
+  ],
+  "W10CGLFourier": [
+    "W8GaussianHorner",
+    "W8BernsteinCheck"
+  ],
+  "W8GaussianHorner": [
+    "W8GaussianFourier",
+    "W8Bernstein"
+  ],
+  "W8GaussianFourier": [],
+  "W8Bernstein": [],
+  "W8BernsteinCheck": [
+    "W8Bernstein"
+  ],
+  "W10CGLData": [],
+  "W10CGLGram": [
+    "W10CGLSourceCheck"
+  ],
+  "W10CGLSourceCheck": [
+    "W10CGLData"
+  ],
+  "W10CGLStrictCost": [
+    "W10CGLIntegralBound",
+    "W8Cost"
+  ],
+  "W10CGLIntegralBound": [
+    "W10CGLSlackIdentity",
+    "W10CGLMomentIntegral"
+  ],
+  "W10CGLSlackIdentity": [
+    "W10CGLMomentData",
+    "W10CGLActualFourier",
+    "W10CGLSlack"
+  ],
+  "W10CGLMomentData": [
+    "W10CGLSourceCheck",
+    "W8CostPrimitive",
+    "W8BernsteinCheck"
+  ],
+  "W8CostPrimitive": [
+    "W8Cost",
+    "W8GaussianData"
+  ],
+  "W8Cost": [
+    "W8Bernstein"
+  ],
+  "W8GaussianData": [
+    "W8Bernstein"
+  ],
+  "W10CGLSlack": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLMomentIntegral": [
+    "W10CGLMomentData"
+  ],
+  "W10CGLNorm": [
+    "W10EPFourCore",
+    "W8Cost"
+  ],
+  "W10EPFourCore": [],
+  "W8GaussianProfile": [
+    "W8Cost",
+    "W8GaussianData"
+  ],
+  "W10CGLRealSigns": [
+    "W10CGLPencil",
+    "W10CGLSignQL",
+    "W10CGLSignQU",
+    "W10CGLSignP"
+  ],
+  "W10CGLPencil": [
+    "W10CGLActualFourier",
+    "W8CostMachin"
+  ],
+  "W8CostMachin": [
+    "W8Cost"
+  ],
+  "W10CGLSignQL": [
+    "W10CGLSignQLCells00",
+    "W10CGLSignQLCells01",
+    "W10CGLSignQLCells02",
+    "W10CGLSignQLCells03",
+    "W10CGLSignQLCells04",
+    "W10CGLSignQLCells05",
+    "W10CGLSignQLCells06",
+    "W10CGLSignQLCells07",
+    "W10CGLSignQLCells08",
+    "W10CGLSignQLCells09",
+    "W10CGLSignQLCells10",
+    "W10CGLSignQLCells11",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQU": [
+    "W10CGLSignQUCells00",
+    "W10CGLSignQUCells01",
+    "W10CGLSignQUCells02",
+    "W10CGLSignQUCells03",
+    "W10CGLSignQUCells04",
+    "W10CGLSignQUCells05",
+    "W10CGLSignQUCells06",
+    "W10CGLSignQUCells07",
+    "W10CGLSignQUCells08",
+    "W10CGLSignQUCells09",
+    "W10CGLSignQUCells10",
+    "W10CGLSignQUCells11",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignP": [
+    "W10CGLSignPCells00",
+    "W10CGLSignPCells01",
+    "W10CGLSignPCells02",
+    "W10CGLSignPCells03",
+    "W10CGLSignPCells04",
+    "W10CGLSignPCells05",
+    "W10CGLSignPCells06",
+    "W10CGLSignPCells07",
+    "W10CGLSignPCells08",
+    "W10CGLSignPCells09",
+    "W10CGLSignPCells10",
+    "W10CGLSignPCells11",
+    "W10CGLSignPCells12",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells12": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSchwartz": [
+    "W10CGLWave"
+  ],
+  "W8Transfer": [
+    "W8Dilation",
+    "W8SpectralTransfer"
+  ],
+  "W8Dilation": [
+    "W7Final",
+    "SelectedAnalysis.W4Fourier"
+  ],
+  "W7Final": [
+    "W7Geometry",
+    "W7ActualFilter"
+  ],
+  "W7Geometry": [
+    "W7Brackets",
+    "W7SingletonRectangle",
+    "W7Transfer",
+    "W7SurvivingBoundary",
+    "W7ActualFilter"
+  ],
+  "W7Brackets": [
+    "SelectedAnalysis.W4WindowFromRoots"
+  ],
+  "SelectedAnalysis.W4WindowFromRoots": [
+    "SelectedAnalysis.W4RecordGeometry",
+    "SelectedAnalysis.W4Slice"
+  ],
+  "SelectedAnalysis.W4RecordGeometry": [
+    "SelectedAnalysis.W4Clusters"
+  ],
+  "SelectedAnalysis.W4Clusters": [
+    "SelectedAnalysis.W4LayoutArray",
+    "SelectedAnalysis.W4BlockWinner"
+  ],
+  "SelectedAnalysis.W4LayoutArray": [
+    "SelectedAnalysis.W3End",
+    "SelectedAnalysis.W3ActualCount"
+  ],
+  "SelectedAnalysis.W3End": [
+    "SelectedAnalysis.W2LayoutCost",
+    "SelectedAnalysis.W2FixedStrip"
+  ],
+  "SelectedAnalysis.W2LayoutCost": [
+    "SelectedAnalysis.W2Completion",
+    "SelectedAnalysis.W2CostTransfer"
+  ],
+  "SelectedAnalysis.W2Completion": [
+    "SelectedAnalysis.W2Blocks"
+  ],
+  "SelectedAnalysis.W2Blocks": [
+    "SelectedAnalysis.V3Finite",
+    "SelectedAnalysis.W2Scales",
+    "SelectedAnalysis.W2Coefficients"
+  ],
+  "SelectedAnalysis.V3Finite": [
+    "SelectedAnalysis.RealTransfer",
+    "SelectedAnalysis.CarrierParity",
+    "SelectedAnalysis.PhaseOrder",
+    "SelectedAnalysis.FiniteWindows",
+    "SelectedAnalysis.FamilyNonzero"
+  ],
+  "SelectedAnalysis.RealTransfer": [
+    "SelectedEnergy.Finite"
+  ],
+  "SelectedEnergy.Finite": [],
+  "SelectedAnalysis.CarrierParity": [
+    "SelectedAnalysis.OddBracket"
+  ],
+  "SelectedAnalysis.OddBracket": [
+    "SelectedAnalysis.Order436"
+  ],
+  "SelectedAnalysis.Order436": [],
+  "SelectedAnalysis.PhaseOrder": [
+    "SelectedAnalysis.Order436",
+    "SelectedAnalysis.OddBracket"
+  ],
+  "SelectedAnalysis.FiniteWindows": [
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "SelectedAnalysis.OriginalStatement": [
+    "SelectedAnalysis.Order436"
+  ],
+  "SelectedAnalysis.FamilyNonzero": [
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "SelectedAnalysis.W2Scales": [],
+  "SelectedAnalysis.W2Coefficients": [],
+  "SelectedAnalysis.W2CostTransfer": [
+    "SelectedAnalysis.W2CosineCost",
+    "SelectedAnalysis.W2Dyadic"
+  ],
+  "SelectedAnalysis.W2CosineCost": [
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "SelectedAnalysis.W2Dyadic": [
+    "SelectedAnalysis.W2Denominator"
+  ],
+  "SelectedAnalysis.W2Denominator": [
+    "SelectedAnalysis.SimpleOriginal"
+  ],
+  "SelectedAnalysis.SimpleOriginal": [
+    "SelectedAnalysis.FiniteWindows",
+    "SelectedAnalysis.SimpleLimit"
+  ],
+  "SelectedAnalysis.SimpleLimit": [],
+  "SelectedAnalysis.W2FixedStrip": [
+    "SelectedAnalysis.W2Completion"
+  ],
+  "SelectedAnalysis.W3ActualCount": [
+    "SelectedAnalysis.W3ZeroMass"
+  ],
+  "SelectedAnalysis.W3ZeroMass": [
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "SelectedAnalysis.W2ExplicitBridge": [
+    "SelectedAnalysis.W2ComponentCount"
+  ],
+  "SelectedAnalysis.W2ComponentCount": [
+    "SelectedAnalysis.FiniteWindows",
+    "SelectedAnalysis.W2A2A3"
+  ],
+  "SelectedAnalysis.W2A2A3": [
+    "SelectedAnalysis.W2PolynomialBridge",
+    "SelectedAnalysis.W2ShortGaussian",
+    "SelectedAnalysis.W2WindowMeasure"
+  ],
+  "SelectedAnalysis.W2PolynomialBridge": [
+    "SelectedAnalysis.W2Polynomial",
+    "SelectedAnalysis.W2MomentBoth",
+    "SelectedAnalysis.W2FourierActual",
+    "SelectedAnalysis.W2ShortDerivative"
+  ],
+  "SelectedAnalysis.W2Polynomial": [
+    "SelectedAnalysis.W2MomentsActual"
+  ],
+  "SelectedAnalysis.W2MomentsActual": [
+    "SelectedAnalysis.W2MomentsSeparated",
+    "SelectedAnalysis.W2MomentsSquare"
+  ],
+  "SelectedAnalysis.W2MomentsSeparated": [
+    "SelectedAnalysis.W2MomentsConstant",
+    "SelectedAnalysis.W2ShortDerivative"
+  ],
+  "SelectedAnalysis.W2MomentsConstant": [
+    "SelectedAnalysis.W2MomentsWaves",
+    "SelectedAnalysis.W2Scales",
+    "SelectedAnalysis.W2Mean"
+  ],
+  "SelectedAnalysis.W2MomentsWaves": [
+    "SelectedAnalysis.W2Osc",
+    "SelectedAnalysis.W2Coefficients"
+  ],
+  "SelectedAnalysis.W2Osc": [],
+  "SelectedAnalysis.W2Mean": [
+    "SelectedAnalysis.W2Osc",
+    "SelectedAnalysis.W2Schur"
+  ],
+  "SelectedAnalysis.W2Schur": [],
+  "SelectedAnalysis.W2ShortDerivative": [
+    "SelectedAnalysis.W2Coefficients",
+    "SelectedAnalysis.W2Osc"
+  ],
+  "SelectedAnalysis.W2MomentsSquare": [
+    "SelectedAnalysis.W2MomentsConstant"
+  ],
+  "SelectedAnalysis.W2MomentBoth": [
+    "SelectedAnalysis.AvgSix436",
+    "SelectedAnalysis.W2MomentAllOpposite",
+    "SelectedAnalysis.W2MomentsMainTerm"
+  ],
+  "SelectedAnalysis.AvgSix436": [
+    "SelectedAnalysis.W2MomentsSquare"
+  ],
+  "SelectedAnalysis.W2MomentAllOpposite": [
+    "SelectedAnalysis.W2MomentOpposite"
+  ],
+  "SelectedAnalysis.W2MomentOpposite": [
+    "SelectedAnalysis.W2MomentsActual",
+    "SelectedAnalysis.W2ProductMean",
+    "SelectedAnalysis.W2Calls"
+  ],
+  "SelectedAnalysis.W2ProductMean": [
+    "SelectedAnalysis.W2Mean",
+    "SelectedAnalysis.W2MomentsProduct"
+  ],
+  "SelectedAnalysis.W2MomentsProduct": [
+    "SelectedAnalysis.PrimeDiagonal"
+  ],
+  "SelectedAnalysis.PrimeDiagonal": [],
+  "SelectedAnalysis.W2Calls": [
+    "SelectedAnalysis.W2Mean",
+    "SelectedAnalysis.W2ShortDerivative"
+  ],
+  "SelectedAnalysis.W2MomentsMainTerm": [
+    "SelectedAnalysis.W2MomentsSquare",
+    "SelectedAnalysis.W2Variance"
+  ],
+  "SelectedAnalysis.W2Variance": [
+    "SelectedAnalysis.W2Scales",
+    "SelectedAnalysis.W2PrimeQuadrature",
+    "SelectedAnalysis.W2Coefficients",
+    "SelectedAnalysis.W2Mertens"
+  ],
+  "SelectedAnalysis.W2PrimeQuadrature": [
+    "SelectedAnalysis.W2Mertens"
+  ],
+  "SelectedAnalysis.W2Mertens": [],
+  "SelectedAnalysis.W2FourierActual": [
+    "SelectedAnalysis.W2ExplicitCosts",
+    "SelectedAnalysis.W2MomentsMainTerm"
+  ],
+  "SelectedAnalysis.W2ExplicitCosts": [
+    "SelectedAnalysis.W2PowerCosts",
+    "SelectedAnalysis.W2Variance",
+    "SelectedAnalysis.W2MomentsConstant"
+  ],
+  "SelectedAnalysis.W2PowerCosts": [
+    "SelectedAnalysis.W2Calls",
+    "SelectedAnalysis.W2Mertens",
+    "SelectedAnalysis.W2Scales"
+  ],
+  "SelectedAnalysis.W2ShortGaussian": [
+    "SelectedAnalysis.W2HaarJoint",
+    "SelectedAnalysis.W2RealTime",
+    "SelectedAnalysis.W2GaussianProjection",
+    "SelectedAnalysis.W2GaussianMoments"
+  ],
+  "SelectedAnalysis.W2HaarJoint": [
+    "SelectedAnalysis.W2HaarMoments",
+    "SelectedAnalysis.W2Polarization"
+  ],
+  "SelectedAnalysis.W2HaarMoments": [
+    "SelectedAnalysis.W2CircleIntegrals",
+    "SelectedAnalysis.W2PhaseLaw",
+    "SelectedAnalysis.W2GaussianMoments"
+  ],
+  "SelectedAnalysis.W2CircleIntegrals": [
+    "SelectedAnalysis.W2Circle"
+  ],
+  "SelectedAnalysis.W2Circle": [
+    "SelectedAnalysis.W2Osc"
+  ],
+  "SelectedAnalysis.W2PhaseLaw": [
+    "SelectedAnalysis.W2Projection"
+  ],
+  "SelectedAnalysis.W2Projection": [
+    "SelectedAnalysis.W2CovarianceTaper"
+  ],
+  "SelectedAnalysis.W2CovarianceTaper": [
+    "SelectedAnalysis.W2Covariance",
+    "SelectedAnalysis.W2Coefficients",
+    "SelectedAnalysis.W2Scales"
+  ],
+  "SelectedAnalysis.W2Covariance": [],
+  "SelectedAnalysis.W2GaussianMoments": [
+    "SelectedAnalysis.GaussianDeterminate"
+  ],
+  "SelectedAnalysis.GaussianDeterminate": [
+    "SelectedAnalysis.MomentIdentification"
+  ],
+  "SelectedAnalysis.MomentIdentification": [],
+  "SelectedAnalysis.W2Polarization": [
+    "SelectedAnalysis.W2Mean"
+  ],
+  "SelectedAnalysis.W2RealTime": [
+    "SelectedAnalysis.W2ShortWords",
+    "SelectedAnalysis.W2HaarWords",
+    "SelectedAnalysis.W2MomentsActual"
+  ],
+  "SelectedAnalysis.W2ShortWords": [
+    "SelectedAnalysis.W2PrimeWords",
+    "SelectedAnalysis.W2CovarianceTaper"
+  ],
+  "SelectedAnalysis.W2PrimeWords": [
+    "SelectedAnalysis.W2Mean"
+  ],
+  "SelectedAnalysis.W2HaarWords": [
+    "SelectedAnalysis.W2PhaseLaw",
+    "SelectedAnalysis.W2PrimeWords"
+  ],
+  "SelectedAnalysis.W2GaussianProjection": [
+    "SelectedAnalysis.W2Polarization"
+  ],
+  "SelectedAnalysis.W2WindowMeasure": [
+    "SelectedAnalysis.W2MomentsMainTerm"
+  ],
+  "SelectedAnalysis.W4BlockWinner": [
+    "SelectedAnalysis.W4Blocks"
+  ],
+  "SelectedAnalysis.W4Blocks": [
+    "SelectedAnalysis.W2RetainedCells",
+    "SelectedAnalysis.W3LogSelberg"
+  ],
+  "SelectedAnalysis.W2RetainedCells": [
+    "SelectedAnalysis.W2UnweightedLaw"
+  ],
+  "SelectedAnalysis.W2UnweightedLaw": [
+    "SelectedAnalysis.W2UnweightedMoments",
+    "SelectedAnalysis.W2GaussianWeak"
+  ],
+  "SelectedAnalysis.W2UnweightedMoments": [
+    "SelectedAnalysis.W2CountMoments",
+    "SelectedAnalysis.W2NearTies"
+  ],
+  "SelectedAnalysis.W2CountMoments": [
+    "SelectedAnalysis.W2ComponentCount"
+  ],
+  "SelectedAnalysis.W2NearTies": [
+    "SelectedAnalysis.W2BlockOscillation",
+    "SelectedAnalysis.W2GaussianProjection",
+    "SelectedAnalysis.W2WindowMeasure",
+    "SelectedAnalysis.Weights",
+    "SelectedAnalysis.WinnerMass"
+  ],
+  "SelectedAnalysis.W2BlockOscillation": [
+    "SelectedAnalysis.W2SelectionBudget"
+  ],
+  "SelectedAnalysis.W2SelectionBudget": [
+    "SelectedAnalysis.W2A6",
+    "SelectedAnalysis.W2Blocks"
+  ],
+  "SelectedAnalysis.W2A6": [
+    "SelectedAnalysis.W2Calls",
+    "SelectedAnalysis.W2Scales",
+    "SelectedAnalysis.W2Mertens"
+  ],
+  "SelectedAnalysis.Weights": [],
+  "SelectedAnalysis.WinnerMass": [],
+  "SelectedAnalysis.W2GaussianWeak": [
+    "SelectedAnalysis.W2TorusWeak",
+    "SelectedAnalysis.W2SquareLaw",
+    "SelectedAnalysis.W2GaussianChar"
+  ],
+  "SelectedAnalysis.W2TorusWeak": [
+    "SelectedAnalysis.W2Polarization"
+  ],
+  "SelectedAnalysis.W2SquareLaw": [
+    "SelectedAnalysis.W2A2A3",
+    "SelectedAnalysis.WeightedGaussian"
+  ],
+  "SelectedAnalysis.WeightedGaussian": [
+    "SelectedAnalysis.Weights",
+    "SelectedAnalysis.WinnerMass"
+  ],
+  "SelectedAnalysis.W2GaussianChar": [
+    "SelectedAnalysis.W2Characteristic",
+    "SelectedAnalysis.W2SquareLaw"
+  ],
+  "SelectedAnalysis.W2Characteristic": [
+    "SelectedAnalysis.W2CharTaylor"
+  ],
+  "SelectedAnalysis.W2CharTaylor": [
+    "SelectedAnalysis.W2Osc",
+    "SelectedAnalysis.W2GaussianMoments"
+  ],
+  "SelectedAnalysis.W3LogSelberg": [
+    "SelectedAnalysis.W3LogIntegrable",
+    "SelectedAnalysis.W2PowerCosts"
+  ],
+  "SelectedAnalysis.W3LogIntegrable": [
+    "SelectedAnalysis.W2UnweightedLaw"
+  ],
+  "SelectedAnalysis.W4Slice": [
+    "SelectedAnalysis.W4GapWitness"
+  ],
+  "SelectedAnalysis.W4GapWitness": [
+    "SelectedAnalysis.W4Clusters"
+  ],
+  "W7SingletonRectangle": [
+    "W7Singleton",
+    "W7Boundary",
+    "W7LocalTransfer"
+  ],
+  "W7Singleton": [
+    "SelectedAnalysis.W4Clusters",
+    "SelectedAnalysis.W2LayoutCost",
+    "SelectedAnalysis.W5DenVertical"
+  ],
+  "SelectedAnalysis.W5DenVertical": [
+    "SelectedAnalysis.W5DenAnchor"
+  ],
+  "SelectedAnalysis.W5DenAnchor": [
+    "SelectedAnalysis.W2FixedStrip"
+  ],
+  "W7Boundary": [
+    "SelectedAnalysis.W5ResidueGeometry",
+    "SelectedAnalysis.W5ShiftDomination",
+    "SelectedAnalysis.W5DenVertical",
+    "SelectedAnalysis.W4BlockWinner"
+  ],
+  "SelectedAnalysis.W5ResidueGeometry": [],
+  "SelectedAnalysis.W5ShiftDomination": [
+    "SelectedAnalysis.W5ShiftArch",
+    "SelectedAnalysis.W5ShiftOccurrence"
+  ],
+  "SelectedAnalysis.W5ShiftArch": [
+    "SelectedAnalysis.W5ShiftTrueLog",
+    "SelectedAnalysis.W5FormulaGamma"
+  ],
+  "SelectedAnalysis.W5ShiftTrueLog": [
+    "SelectedAnalysis.W5ShiftDivisor",
+    "SelectedAnalysis.W5ShiftProduct"
+  ],
+  "SelectedAnalysis.W5ShiftDivisor": [
+    "SelectedAnalysis.W5ShiftGrowth",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Order"
+  ],
+  "SelectedAnalysis.W5ShiftGrowth": [
+    "SelectedAnalysis.W5ShiftRight",
+    "SelectedAnalysis.W5ShiftCanonical"
+  ],
+  "SelectedAnalysis.W5ShiftRight": [
+    "SelectedAnalysis.W5ShiftStrip",
+    "SelectedAnalysis.W5ShiftMellin"
+  ],
+  "SelectedAnalysis.W5ShiftStrip": [],
+  "SelectedAnalysis.W5ShiftMellin": [],
+  "SelectedAnalysis.W5ShiftCanonical": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct",
+    "SelectedAnalysis.W5ShiftKernel",
+    "SelectedAnalysis.W3LogHorizontal",
+    "SelectedAnalysis.W3Actual",
+    "SelectedAnalysis.W2Completion"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm": [],
+  "SelectedAnalysis.W5ShiftKernel": [],
+  "SelectedAnalysis.W3LogHorizontal": [
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "SelectedAnalysis.W3Actual": [
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Order": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.AbsMax",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanInverseFactorBound",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanMajorantBound",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanProductBound",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly.Growth"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor",
+    "PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientRemovable"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientRemovable": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientConvergence"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientConvergence": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorPartialProductFactor"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorPartialProductFactor": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorSupport"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorSupport": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorUnits"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorUnits": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.AbsMax": [],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanInverseFactorBound": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanMajorantBound": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanProductBound": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly.Growth": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly",
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly": [
+    "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.BorelCaratheodory"
+  ],
+  "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.BorelCaratheodory": [],
+  "SelectedAnalysis.W5ShiftProduct": [
+    "SelectedAnalysis.W5ShiftCanonical"
+  ],
+  "SelectedAnalysis.W5FormulaGamma": [
+    "SelectedAnalysis.W5FormulaAssembly",
+    "SelectedAnalysis.W5FormulaGammaFactor",
+    "SelectedAnalysis.W5FormulaGammaVertical"
+  ],
+  "SelectedAnalysis.W5FormulaAssembly": [
+    "SelectedAnalysis.W5FormulaPrime",
+    "SelectedAnalysis.W3ClassicalBridge"
+  ],
+  "SelectedAnalysis.W5FormulaPrime": [
+    "SelectedAnalysis.W5FormulaFourier"
+  ],
+  "SelectedAnalysis.W5FormulaFourier": [
+    "SelectedAnalysis.W3Actual"
+  ],
+  "SelectedAnalysis.W3ClassicalBridge": [
+    "SelectedAnalysis.W3ZeroBridge",
+    "SelectedAnalysis.W3ActualSigned",
+    "SelectedAnalysis.W3EndUnit",
+    "SelectedAnalysis.W3WeilPrime",
+    "SelectedAnalysis.W3ArchWindow",
+    "SelectedAnalysis.W3ExtGamma",
+    "SelectedAnalysis.W3LogIntegrable",
+    "SelectedAnalysis.W2ActualA5",
+    "SelectedAnalysis.W2SquareWinner"
+  ],
+  "SelectedAnalysis.W3ZeroBridge": [
+    "SelectedAnalysis.W3ZeroWindow",
+    "SelectedAnalysis.W3ZeroShell"
+  ],
+  "SelectedAnalysis.W3ZeroWindow": [
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "SelectedAnalysis.W3ZeroShell": [
+    "SelectedAnalysis.W3ZeroMass"
+  ],
+  "SelectedAnalysis.W3ActualSigned": [
+    "SelectedAnalysis.W3Actual",
+    "SelectedAnalysis.W3ZeroMass"
+  ],
+  "SelectedAnalysis.W3EndUnit": [
+    "SelectedAnalysis.W3EndMajorant",
+    "SelectedAnalysis.W3ZeroMass"
+  ],
+  "SelectedAnalysis.W3EndMajorant": [
+    "SelectedAnalysis.W2ComponentCount",
+    "SelectedAnalysis.W2Fourth"
+  ],
+  "SelectedAnalysis.W2Fourth": [
+    "SelectedAnalysis.W2Calls",
+    "SelectedAnalysis.W2Scales",
+    "SelectedAnalysis.W2A6",
+    "SelectedAnalysis.W2ProductMean"
+  ],
+  "SelectedAnalysis.W3WeilPrime": [
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "SelectedAnalysis.W3ArchWindow": [
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "SelectedAnalysis.W3ExtGamma": [
+    "SelectedAnalysis.W3ExtStirling",
+    "SelectedAnalysis.W2ComponentCount"
+  ],
+  "SelectedAnalysis.W3ExtStirling": [
+    "SelectedAnalysis.W3ExtGammaSeries"
+  ],
+  "SelectedAnalysis.W3ExtGammaSeries": [],
+  "SelectedAnalysis.W2ActualA5": [
+    "SelectedAnalysis.W2CountWinner",
+    "SelectedAnalysis.W2UnweightedLaw"
+  ],
+  "SelectedAnalysis.W2CountWinner": [
+    "SelectedAnalysis.W2CountSelector",
+    "SelectedAnalysis.W2NearTies"
+  ],
+  "SelectedAnalysis.W2CountSelector": [
+    "SelectedAnalysis.W2CountMoments",
+    "SelectedAnalysis.WeightedGaussian"
+  ],
+  "SelectedAnalysis.W2SquareWinner": [
+    "SelectedAnalysis.W2SquareLaw",
+    "SelectedAnalysis.W2ComponentCount",
+    "SelectedAnalysis.W2WeightTransfer",
+    "SelectedAnalysis.W2UnweightedLaw"
+  ],
+  "SelectedAnalysis.W2WeightTransfer": [
+    "SelectedAnalysis.WeightedGaussian"
+  ],
+  "SelectedAnalysis.W5FormulaGammaFactor": [
+    "SelectedAnalysis.W3ExtStirling"
+  ],
+  "SelectedAnalysis.W5FormulaGammaVertical": [
+    "SelectedAnalysis.W5FormulaPrime"
+  ],
+  "SelectedAnalysis.W5ShiftOccurrence": [
+    "SelectedAnalysis.W5ShiftTrueLog",
+    "SelectedAnalysis.W5SelbergRay",
+    "SelectedAnalysis.W5SelbergNear",
+    "SelectedAnalysis.W5ShiftMass"
+  ],
+  "SelectedAnalysis.W5SelbergRay": [
+    "SelectedAnalysis.W5SelbergNear",
+    "SelectedAnalysis.W3ActualCount"
+  ],
+  "SelectedAnalysis.W5SelbergNear": [
+    "SelectedAnalysis.W5SelbergContract"
+  ],
+  "SelectedAnalysis.W5SelbergContract": [
+    "SelectedAnalysis.W5SelbergTrivial",
+    "SelectedAnalysis.W3LogRemainder",
+    "SelectedAnalysis.W3ClassicalBridge"
+  ],
+  "SelectedAnalysis.W5SelbergTrivial": [
+    "SelectedAnalysis.W5SelbergHorizontal"
+  ],
+  "SelectedAnalysis.W5SelbergHorizontal": [
+    "SelectedAnalysis.W3LogKernelMean"
+  ],
+  "SelectedAnalysis.W3LogKernelMean": [
+    "SelectedAnalysis.W3LogKernel",
+    "SelectedAnalysis.W2ShiftKernels"
+  ],
+  "SelectedAnalysis.W3LogKernel": [
+    "SelectedAnalysis.W3LogHorizontal"
+  ],
+  "SelectedAnalysis.W2ShiftKernels": [],
+  "SelectedAnalysis.W3LogRemainder": [
+    "SelectedAnalysis.W3LogHorizontal",
+    "SelectedAnalysis.W3LogSelberg"
+  ],
+  "SelectedAnalysis.W5ShiftMass": [
+    "SelectedAnalysis.W5ShiftKernel",
+    "SelectedAnalysis.W2ShiftKernels"
+  ],
+  "W7LocalTransfer": [
+    "W7Rouche",
+    "SelectedAnalysis.W5DenVertical",
+    "SelectedAnalysis.W5DenHeight"
+  ],
+  "W7Rouche": [
+    "SelectedAnalysis.W5ResidueWeighted"
+  ],
+  "SelectedAnalysis.W5ResidueWeighted": [
+    "SelectedAnalysis.W5ResidueContour"
+  ],
+  "SelectedAnalysis.W5ResidueContour": [
+    "SelectedAnalysis.W5ResidueGeometry"
+  ],
+  "SelectedAnalysis.W5DenHeight": [
+    "SelectedAnalysis.W3End",
+    "SelectedAnalysis.W4EndpointInputs"
+  ],
+  "SelectedAnalysis.W4EndpointInputs": [
+    "SelectedAnalysis.W4Blocks",
+    "SelectedAnalysis.W3End",
+    "SelectedAnalysis.W3ClassicalBridge"
+  ],
+  "W7Transfer": [
+    "W7Arrays",
+    "W7SingletonRectangle",
+    "W7Specification",
+    "W7Analytic"
+  ],
+  "W7Arrays": [
+    "W7Limits",
+    "W7FilteredGrid",
+    "W7Singleton"
+  ],
+  "W7Limits": [
+    "SelectedAnalysis.W6Final"
+  ],
+  "SelectedAnalysis.W6Final": [
+    "SelectedAnalysis.W5Final"
+  ],
+  "SelectedAnalysis.W5Final": [
+    "SelectedAnalysis.W5OneInput",
+    "SelectedAnalysis.W5SelbergDualFormula",
+    "SelectedAnalysis.W5SelbergArch",
+    "SelectedAnalysis.W5SelbergHalfPlane",
+    "SelectedAnalysis.W5SelbergTransfer"
+  ],
+  "SelectedAnalysis.W5OneInput": [
+    "SelectedAnalysis.W5TwoInputs",
+    "SelectedAnalysis.W5FormulaEnd"
+  ],
+  "SelectedAnalysis.W5TwoInputs": [
+    "SelectedAnalysis.W5Denominator",
+    "SelectedAnalysis.W5ShiftEnd"
+  ],
+  "SelectedAnalysis.W5Denominator": [
+    "SelectedAnalysis.W5FamilyGrowth",
+    "SelectedAnalysis.W5RepresentationAnalytic",
+    "SelectedAnalysis.W5CountRadius",
+    "SelectedAnalysis.W4ConditionalEndpoint"
+  ],
+  "SelectedAnalysis.W5FamilyGrowth": [
+    "SelectedAnalysis.W5AbelBounds",
+    "SelectedAnalysis.W5DirichletRepresentation",
+    "SelectedAnalysis.W5GrowthSelection"
+  ],
+  "SelectedAnalysis.W5AbelBounds": [
+    "SelectedAnalysis.W5AbelDifference"
+  ],
+  "SelectedAnalysis.W5AbelDifference": [],
+  "SelectedAnalysis.W5DirichletRepresentation": [
+    "SelectedAnalysis.W5DenPeriodic",
+    "SelectedAnalysis.W5AbelDifference"
+  ],
+  "SelectedAnalysis.W5DenPeriodic": [
+    "SelectedAnalysis.W2FixedStrip"
+  ],
+  "SelectedAnalysis.W5GrowthSelection": [
+    "SelectedAnalysis.W5GrowthTarget"
+  ],
+  "SelectedAnalysis.W5GrowthTarget": [
+    "SelectedAnalysis.W2FixedStrip",
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "SelectedAnalysis.W5RepresentationAnalytic": [
+    "SelectedAnalysis.W5DirichletRepresentation",
+    "SelectedAnalysis.W5AbelBounds"
+  ],
+  "SelectedAnalysis.W5CountRadius": [
+    "SelectedAnalysis.W5CountActual",
+    "SelectedAnalysis.W5CountGrowth",
+    "SelectedAnalysis.W5JensenEndpoint"
+  ],
+  "SelectedAnalysis.W5CountActual": [
+    "SelectedAnalysis.W5CountAveraged"
+  ],
+  "SelectedAnalysis.W5CountAveraged": [
+    "SelectedAnalysis.W5CountDivisor"
+  ],
+  "SelectedAnalysis.W5CountDivisor": [
+    "SelectedAnalysis.W5CountDisk"
+  ],
+  "SelectedAnalysis.W5CountDisk": [
+    "SelectedAnalysis.W5DenAnchor"
+  ],
+  "SelectedAnalysis.W5CountGrowth": [
+    "SelectedAnalysis.W5GrowthTarget",
+    "SelectedAnalysis.W5CountAngular"
+  ],
+  "SelectedAnalysis.W5CountAngular": [],
+  "SelectedAnalysis.W5JensenEndpoint": [
+    "SelectedAnalysis.W5CountDisk",
+    "SelectedAnalysis.W4EndpointInputs",
+    "SelectedAnalysis.W2Denominator"
+  ],
+  "SelectedAnalysis.W4ConditionalEndpoint": [
+    "SelectedAnalysis.W4ActualBudgets",
+    "SelectedAnalysis.W4EndpointInputs",
+    "SelectedAnalysis.W4EnergyBudget",
+    "SelectedAnalysis.SimpleOriginal"
+  ],
+  "SelectedAnalysis.W4ActualBudgets": [
+    "SelectedAnalysis.W4WindowBudgets",
+    "SelectedAnalysis.W4WindowFromRoots",
+    "SelectedAnalysis.W4A7"
+  ],
+  "SelectedAnalysis.W4WindowBudgets": [
+    "SelectedAnalysis.W4Regroup",
+    "SelectedAnalysis.W4LimitAlgebra"
+  ],
+  "SelectedAnalysis.W4Regroup": [
+    "SelectedAnalysis.W4Clusters",
+    "SelectedAnalysis.W4Won",
+    "SelectedAnalysis.W4Row"
+  ],
+  "SelectedAnalysis.W4Won": [
+    "SelectedAnalysis.W4BlockWinner",
+    "SelectedAnalysis.W4LayoutArray",
+    "SelectedAnalysis.W2Boundary"
+  ],
+  "SelectedAnalysis.W2Boundary": [
+    "SelectedAnalysis.Weights"
+  ],
+  "SelectedAnalysis.W4Row": [
+    "SelectedAnalysis.W4LayoutArray"
+  ],
+  "SelectedAnalysis.W4LimitAlgebra": [
+    "SelectedAnalysis.W4CosProfile",
+    "SelectedAnalysis.W4Cost",
+    "SelectedAnalysis.W4Blocks",
+    "SelectedAnalysis.W3End"
+  ],
+  "SelectedAnalysis.W4CosProfile": [
+    "SelectedAnalysis.W4Cosine"
+  ],
+  "SelectedAnalysis.W4Cosine": [
+    "SelectedAnalysis.W2CosineCost",
+    "SelectedAnalysis.W2FourierActual"
+  ],
+  "SelectedAnalysis.W4Cost": [
+    "SelectedAnalysis.W4Cosine"
+  ],
+  "SelectedAnalysis.W4A7": [
+    "SelectedAnalysis.W4Region",
+    "SelectedAnalysis.W4KeptCost",
+    "SelectedAnalysis.W4CountTest",
+    "SelectedAnalysis.W4CountMass",
+    "SelectedAnalysis.W4UniformEnvelope"
+  ],
+  "SelectedAnalysis.W4Region": [
+    "SelectedAnalysis.W4BlockWinner",
+    "SelectedAnalysis.W3SelectedLimits"
+  ],
+  "SelectedAnalysis.W3SelectedLimits": [
+    "SelectedAnalysis.W3WideYoung",
+    "SelectedAnalysis.W3NarrowFourth",
+    "SelectedAnalysis.W3LogSelberg"
+  ],
+  "SelectedAnalysis.W3WideYoung": [
+    "SelectedAnalysis.W3Wide",
+    "SelectedAnalysis.W3ZeroShell"
+  ],
+  "SelectedAnalysis.W3Wide": [
+    "SelectedAnalysis.W3EndMajorant",
+    "SelectedAnalysis.W2WindowMeasure"
+  ],
+  "SelectedAnalysis.W3NarrowFourth": [
+    "SelectedAnalysis.W3ClassicalBridge",
+    "SelectedAnalysis.W3EndFourth",
+    "SelectedAnalysis.W3Wide"
+  ],
+  "SelectedAnalysis.W3EndFourth": [
+    "SelectedAnalysis.W3EndFourthArithmetic"
+  ],
+  "SelectedAnalysis.W3EndFourthArithmetic": [
+    "SelectedAnalysis.W3EndMajorant",
+    "SelectedAnalysis.W2ExplicitBridge"
+  ],
+  "SelectedAnalysis.W4KeptCost": [
+    "SelectedAnalysis.W4Won",
+    "SelectedAnalysis.W4Local"
+  ],
+  "SelectedAnalysis.W4Local": [
+    "SelectedAnalysis.W2Boundary",
+    "SelectedAnalysis.W2ComponentCount"
+  ],
+  "SelectedAnalysis.W4CountTest": [
+    "SelectedAnalysis.W3EndMajorant"
+  ],
+  "SelectedAnalysis.W4CountMass": [
+    "SelectedAnalysis.W4LayoutArray",
+    "SelectedAnalysis.W4Cell",
+    "SelectedAnalysis.W4EnvelopeTail",
+    "SelectedAnalysis.W2Boundary"
+  ],
+  "SelectedAnalysis.W4Cell": [
+    "SelectedAnalysis.W3NarrowFourth"
+  ],
+  "SelectedAnalysis.W4EnvelopeTail": [
+    "SelectedAnalysis.W4Envelope"
+  ],
+  "SelectedAnalysis.W4Envelope": [
+    "SelectedAnalysis.W3WideYoung"
+  ],
+  "SelectedAnalysis.W4UniformEnvelope": [
+    "SelectedAnalysis.W4EnvelopeTail",
+    "SelectedAnalysis.W4Cell",
+    "SelectedAnalysis.W2Boundary",
+    "SelectedAnalysis.W2WeightTransfer"
+  ],
+  "SelectedAnalysis.W4EnergyBudget": [
+    "SelectedAnalysis.W4EnergyRows",
+    "SelectedAnalysis.W4EnergyError",
+    "SelectedAnalysis.W4EnergyComparator",
+    "SelectedAnalysis.W4KeptCosine",
+    "SelectedAnalysis.W4Gram"
+  ],
+  "SelectedAnalysis.W4EnergyRows": [
+    "SelectedAnalysis.W4Row",
+    "SelectedAnalysis.W4KeptCost",
+    "SelectedAnalysis.W4UniformEnvelope"
+  ],
+  "SelectedAnalysis.W4EnergyError": [
+    "SelectedAnalysis.W4KeptCost",
+    "SelectedAnalysis.W4UniformEnvelope"
+  ],
+  "SelectedAnalysis.W4EnergyComparator": [
+    "SelectedAnalysis.W4Local",
+    "SelectedAnalysis.W4Won",
+    "SelectedAnalysis.W4UniformEnvelope"
+  ],
+  "SelectedAnalysis.W4KeptCosine": [
+    "SelectedAnalysis.W4RegionBound",
+    "SelectedAnalysis.W4CosineWinner",
+    "SelectedAnalysis.W4Decay"
+  ],
+  "SelectedAnalysis.W4RegionBound": [
+    "SelectedAnalysis.W4Region",
+    "SelectedAnalysis.W4SquareEnvelope"
+  ],
+  "SelectedAnalysis.W4SquareEnvelope": [
+    "SelectedAnalysis.W4UniformEnvelope"
+  ],
+  "SelectedAnalysis.W4CosineWinner": [
+    "SelectedAnalysis.W4WinnerSmooth",
+    "SelectedAnalysis.W4Spectral",
+    "SelectedAnalysis.W4CountTest",
+    "SelectedAnalysis.W4Decay",
+    "SelectedAnalysis.W4Blocks"
+  ],
+  "SelectedAnalysis.W4WinnerSmooth": [
+    "SelectedAnalysis.W4SquareEnvelope",
+    "SelectedAnalysis.W4FourSmooth",
+    "SelectedAnalysis.W3SelectedLimits"
+  ],
+  "SelectedAnalysis.W4FourSmooth": [
+    "SelectedAnalysis.W4Fourier"
+  ],
+  "SelectedAnalysis.W4Fourier": [
+    "SelectedAnalysis.W3EndMajorant",
+    "SelectedAnalysis.W2Boundary"
+  ],
+  "SelectedAnalysis.W4Spectral": [
+    "SelectedAnalysis.W4CosProfile",
+    "SelectedAnalysis.W4Cost",
+    "SelectedAnalysis.W4FourSmooth",
+    "SelectedAnalysis.W2SquareWinner"
+  ],
+  "SelectedAnalysis.W4Decay": [
+    "SelectedAnalysis.W4DecayEstimate",
+    "SelectedAnalysis.W4DecayFinish",
+    "SelectedAnalysis.W4EnvelopeTail"
+  ],
+  "SelectedAnalysis.W4DecayEstimate": [
+    "SelectedAnalysis.W4DecayProfile",
+    "SelectedAnalysis.W4CosIBP"
+  ],
+  "SelectedAnalysis.W4DecayProfile": [
+    "SelectedAnalysis.W4CosProfile"
+  ],
+  "SelectedAnalysis.W4CosIBP": [
+    "SelectedAnalysis.W4CosProfile"
+  ],
+  "SelectedAnalysis.W4DecayFinish": [
+    "SelectedAnalysis.W4CosTransform"
+  ],
+  "SelectedAnalysis.W4CosTransform": [
+    "SelectedAnalysis.W4CosProfile",
+    "SelectedAnalysis.W4Fourier"
+  ],
+  "SelectedAnalysis.W4Gram": [
+    "SelectedAnalysis.W4PairBounds",
+    "SelectedAnalysis.W4Decay",
+    "SelectedAnalysis.W4Row",
+    "SelectedAnalysis.W4Clusters"
+  ],
+  "SelectedAnalysis.W4PairBounds": [
+    "SelectedAnalysis.W4Pair"
+  ],
+  "SelectedAnalysis.W4Pair": [
+    "SelectedAnalysis.W4CosTransform",
+    "SelectedAnalysis.W4Cost",
+    "SelectedAnalysis.W4FourSmooth"
+  ],
+  "SelectedAnalysis.W5ShiftEnd": [
+    "SelectedAnalysis.W5ShiftDomination",
+    "SelectedAnalysis.W5ComponentCount",
+    "SelectedAnalysis.W4EndpointInputs"
+  ],
+  "SelectedAnalysis.W5ComponentCount": [
+    "SelectedAnalysis.W5ComponentJensen",
+    "SelectedAnalysis.W5ComponentGrowth"
+  ],
+  "SelectedAnalysis.W5ComponentJensen": [
+    "SelectedAnalysis.W5CountDivisor",
+    "SelectedAnalysis.W2ComponentCount",
+    "SelectedAnalysis.W3ZeroShell"
+  ],
+  "SelectedAnalysis.W5ComponentGrowth": [
+    "SelectedAnalysis.W5Denominator"
+  ],
+  "SelectedAnalysis.W5FormulaEnd": [
+    "SelectedAnalysis.W5FormulaGoodHeight",
+    "SelectedAnalysis.W5FormulaHorizontal",
+    "SelectedAnalysis.W5ResidueActual",
+    "SelectedAnalysis.W5FormulaRectangleLimit",
+    "SelectedAnalysis.W5FormulaReduced",
+    "SelectedAnalysis.W5ShiftCanonical",
+    "SelectedAnalysis.W4EndpointInputs"
+  ],
+  "SelectedAnalysis.W5FormulaGoodHeight": [
+    "SelectedAnalysis.W5ComponentCount",
+    "SelectedAnalysis.W5FormulaChiDisk"
+  ],
+  "SelectedAnalysis.W5FormulaChiDisk": [
+    "SelectedAnalysis.W5FormulaLBound",
+    "SelectedAnalysis.W5FormulaLandau"
+  ],
+  "SelectedAnalysis.W5FormulaLBound": [],
+  "SelectedAnalysis.W5FormulaLandau": [
+    "SelectedAnalysis.W5FormulaDisk"
+  ],
+  "SelectedAnalysis.W5FormulaDisk": [],
+  "SelectedAnalysis.W5FormulaHorizontal": [
+    "SelectedAnalysis.W5FormulaLineLimit"
+  ],
+  "SelectedAnalysis.W5FormulaLineLimit": [
+    "SelectedAnalysis.W5FormulaReduced",
+    "SelectedAnalysis.W5ShiftCanonical"
+  ],
+  "SelectedAnalysis.W5FormulaReduced": [
+    "SelectedAnalysis.W5FormulaGamma",
+    "SelectedAnalysis.W5FormulaZero"
+  ],
+  "SelectedAnalysis.W5FormulaZero": [
+    "SelectedAnalysis.W5FormulaAssembly"
+  ],
+  "SelectedAnalysis.W5ResidueActual": [
+    "SelectedAnalysis.W5ResidueWeighted",
+    "SelectedAnalysis.W5ResidueCompletion"
+  ],
+  "SelectedAnalysis.W5ResidueCompletion": [
+    "SelectedAnalysis.W5FormulaAssembly",
+    "SelectedAnalysis.W5FormulaGammaVertical"
+  ],
+  "SelectedAnalysis.W5FormulaRectangleLimit": [
+    "SelectedAnalysis.W5FormulaLineLimit",
+    "SelectedAnalysis.W5ResidueContour",
+    "SelectedAnalysis.W5ComponentCount",
+    "SelectedAnalysis.W5SelbergFar"
+  ],
+  "SelectedAnalysis.W5SelbergFar": [
+    "SelectedAnalysis.W5SelbergNear",
+    "SelectedAnalysis.W5FormulaZero"
+  ],
+  "SelectedAnalysis.W5SelbergDualFormula": [
+    "SelectedAnalysis.W5SelbergMollified",
+    "SelectedAnalysis.W5SelbergLimit"
+  ],
+  "SelectedAnalysis.W5SelbergMollified": [
+    "SelectedAnalysis.W5SelbergMollifier",
+    "SelectedAnalysis.W5SelbergApproximation"
+  ],
+  "SelectedAnalysis.W5SelbergMollifier": [
+    "SelectedAnalysis.W4FourSmooth",
+    "SelectedAnalysis.W5FormulaFourier"
+  ],
+  "SelectedAnalysis.W5SelbergApproximation": [
+    "SelectedAnalysis.W5FormulaLineLimit"
+  ],
+  "SelectedAnalysis.W5SelbergLimit": [
+    "SelectedAnalysis.W5SelbergCompact",
+    "SelectedAnalysis.W5FormulaGammaVertical",
+    "SelectedAnalysis.W5FormulaZero"
+  ],
+  "SelectedAnalysis.W5SelbergCompact": [
+    "SelectedAnalysis.W5SelbergEuler"
+  ],
+  "SelectedAnalysis.W5SelbergEuler": [
+    "SelectedAnalysis.W5SelbergRamp",
+    "SelectedAnalysis.W5FormulaPrime"
+  ],
+  "SelectedAnalysis.W5SelbergRamp": [
+    "SelectedAnalysis.W5SelbergContract"
+  ],
+  "SelectedAnalysis.W5SelbergArch": [
+    "SelectedAnalysis.W5SelbergArchInterchange",
+    "SelectedAnalysis.W5SelbergArchFourier",
+    "SelectedAnalysis.W5SelbergDominated"
+  ],
+  "SelectedAnalysis.W5SelbergArchInterchange": [
+    "SelectedAnalysis.W5SelbergArchSeries",
+    "SelectedAnalysis.W5SelbergCompact",
+    "SelectedAnalysis.W5FormulaAssembly"
+  ],
+  "SelectedAnalysis.W5SelbergArchSeries": [
+    "SelectedAnalysis.W5SelbergRamp",
+    "SelectedAnalysis.W3ExtGamma"
+  ],
+  "SelectedAnalysis.W5SelbergArchFourier": [
+    "SelectedAnalysis.W5SelbergArchSwap",
+    "SelectedAnalysis.W5SelbergArchLaplace"
+  ],
+  "SelectedAnalysis.W5SelbergArchSwap": [
+    "SelectedAnalysis.W5SelbergArchSeries",
+    "SelectedAnalysis.W5FormulaFourier"
+  ],
+  "SelectedAnalysis.W5SelbergArchLaplace": [
+    "SelectedAnalysis.W5SelbergArchSeries"
+  ],
+  "SelectedAnalysis.W5SelbergDominated": [
+    "SelectedAnalysis.W5SelbergNormal",
+    "SelectedAnalysis.W5SelbergCompact",
+    "SelectedAnalysis.W5FormulaGammaVertical"
+  ],
+  "SelectedAnalysis.W5SelbergNormal": [
+    "SelectedAnalysis.W5SelbergEuler",
+    "SelectedAnalysis.W5SelbergFar"
+  ],
+  "SelectedAnalysis.W5SelbergHalfPlane": [
+    "SelectedAnalysis.W5SelbergContinuation"
+  ],
+  "SelectedAnalysis.W5SelbergContinuation": [
+    "SelectedAnalysis.W5SelbergNormal",
+    "SelectedAnalysis.W5ComponentCount"
+  ],
+  "SelectedAnalysis.W5SelbergTransfer": [
+    "SelectedAnalysis.W5SelbergEstimate",
+    "SelectedAnalysis.W4ComponentInputs",
+    "SelectedAnalysis.W4EndpointInputs"
+  ],
+  "SelectedAnalysis.W5SelbergEstimate": [
+    "SelectedAnalysis.W5SelbergRay",
+    "SelectedAnalysis.W5SelbergFar"
+  ],
+  "SelectedAnalysis.W4ComponentInputs": [
+    "SelectedAnalysis.W4Blocks"
+  ],
+  "W7FilteredGrid": [
+    "W7Filter"
+  ],
+  "W7Filter": [
+    "SelectedAnalysis.W4WindowFromRoots",
+    "SelectedAnalysis.W4WindowBudgets"
+  ],
+  "W7Specification": [
+    "SelectedAnalysis.W6Final",
+    "SelectedAnalysis.W6Nonvacuity"
+  ],
+  "SelectedAnalysis.W6Nonvacuity": [
+    "SelectedAnalysis.OriginalStatement"
+  ],
+  "W7Analytic": [
+    "SelectedAnalysis.W5Final"
+  ],
+  "W7SurvivingBoundary": [
+    "W7Boundary",
+    "W7ActualFilter"
+  ],
+  "W7ActualFilter": [
+    "W7GridRate",
+    "W7LogBounds"
+  ],
+  "W7GridRate": [
+    "W7FilteredGrid"
+  ],
+  "W7LogBounds": [
+    "W7Analytic",
+    "W7Prime"
+  ],
+  "W7Prime": [
+    "SelectedAnalysis.W5Final"
+  ],
+  "W8SpectralTransfer": [
+    "W8SpectralRows",
+    "W8SquareMajorant",
+    "W8EnergyProfile"
+  ],
+  "W8SpectralRows": [
+    "W7Limits"
+  ],
+  "W8SquareMajorant": [
+    "W7Limits"
+  ],
+  "W8EnergyProfile": [
+    "W8Energy"
+  ],
+  "W8Energy": [
+    "W7Limits",
+    "SelectedAnalysis.W4EnergyRows",
+    "SelectedAnalysis.W4EnergyError",
+    "SelectedAnalysis.W4EnergyComparator",
+    "SelectedAnalysis.W4KeptCosine",
+    "SelectedAnalysis.W4Gram"
+  ],
+  "W10CGLRawEnd": [
+    "W10CGLParentTransfer",
+    "W10CGLSignProfile",
+    "SelectedAnalysis.W6Nonvacuity"
+  ],
+  "W10CGLParentTransfer": [
+    "W10CGLTransferAdapter",
+    "W8Transfer"
+  ],
+  "W10CGLTransferAdapter": [
+    "W10CGLWitness",
+    "W10CGLRawTarget"
+  ],
+  "W10CGLWitness": [
+    "W10CGLWave",
+    "W10CGLWitnessIntegrability",
+    "W10EPWitnessFourier"
+  ],
+  "W10CGLWitnessIntegrability": [
+    "W10CGLNorm",
+    "W10CGLStrictCost",
+    "W8GaussianProfile"
+  ],
+  "W10EPWitnessFourier": [
+    "W10EPInfimum"
+  ],
+  "W10EPInfimum": [
+    "W10EPDensity"
+  ],
+  "W10EPDensity": [
+    "W10EPFirstStage",
+    "W10EPSecondCost"
+  ],
+  "W10EPFirstStage": [
+    "W10EPKernels",
+    "W10EPBandCost"
+  ],
+  "W10EPKernels": [
+    "W10EPFourCore",
+    "W10EPApprox"
+  ],
+  "W10EPApprox": [],
+  "W10EPBandCost": [],
+  "W10EPSecondCost": [
+    "W10EPBandCost"
+  ],
+  "W10CGLRawTarget": [
+    "SelectedAnalysis.OriginalStatement"
+  ]
+}
